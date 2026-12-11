@@ -51,6 +51,16 @@
     <string name="theme_light">Hell</string>
     <string name="theme_dark">Dunkel</string>
     <string name="theme_auto">Auto</string>
+    <string name="settings_section_sound">Klang</string>
+    <string name="settings_equalizer">Equalizer</string>
+    <string name="settings_equalizer_hint">Passe Bass, Mitten und Höhen für deine Kopfhörer oder Lautsprecher an.</string>
+    <string name="equalizer_unavailable">Der Equalizer ist auf diesem Gerät nicht verfügbar.</string>
+    <string name="equalizer_enable">Equalizer aktivieren</string>
+    <string name="equalizer_reset">Zurücksetzen</string>
+    <string name="equalizer_save_preset">Voreinstellung speichern</string>
+    <string name="equalizer_save_preset_dialog_title">Equalizer-Voreinstellung speichern</string>
+    <string name="equalizer_preset_untitled">Unbenannte Voreinstellung</string>
+    <string name="equalizer_preset_name_hint">Wenn leer, wird sie als \"Unbenannte Voreinstellung\" gespeichert. Eine Voreinstellung mit demselben Namen wird ersetzt.</string>
     <string name="language_english">English</string>
     <string name="language_chinese">中文 (简体)</string>
     <string name="language_hindi">हिंदी</string>

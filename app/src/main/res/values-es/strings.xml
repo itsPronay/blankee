@@ -51,6 +51,16 @@
     <string name="theme_light">Claro</string>
     <string name="theme_dark">Oscuro</string>
     <string name="theme_auto">Auto</string>
+    <string name="settings_section_sound">Sonido</string>
+    <string name="settings_equalizer">Ecualizador</string>
+    <string name="settings_equalizer_hint">Ajusta graves, medios y agudos para tus auriculares o altavoz.</string>
+    <string name="equalizer_unavailable">El ecualizador no está disponible en este dispositivo.</string>
+    <string name="equalizer_enable">Activar ecualizador</string>
+    <string name="equalizer_reset">Restablecer</string>
+    <string name="equalizer_save_preset">Guardar preajuste</string>
+    <string name="equalizer_save_preset_dialog_title">Guardar preajuste del ecualizador</string>
+    <string name="equalizer_preset_untitled">Preajuste sin título</string>
+    <string name="equalizer_preset_name_hint">Si se deja en blanco, se guardará como \"Preajuste sin título\". Un preajuste con el mismo nombre se reemplazará.</string>
     <string name="language_english">English</string>
     <string name="language_bengali">বাংলা</string>
     <string name="language_hindi">हिंदी</string>

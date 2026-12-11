@@ -51,6 +51,16 @@
     <string name="theme_light">Clair</string>
     <string name="theme_dark">Sombre</string>
     <string name="theme_auto">Auto</string>
+    <string name="settings_section_sound">Son</string>
+    <string name="settings_equalizer">Égaliseur</string>
+    <string name="settings_equalizer_hint">Réglez les basses, les médiums et les aigus pour votre casque ou votre haut-parleur.</string>
+    <string name="equalizer_unavailable">L\'égaliseur n\'est pas disponible sur cet appareil.</string>
+    <string name="equalizer_enable">Activer l\'égaliseur</string>
+    <string name="equalizer_reset">Réinitialiser</string>
+    <string name="equalizer_save_preset">Enregistrer un préset</string>
+    <string name="equalizer_save_preset_dialog_title">Enregistrer un préset d\'égaliseur</string>
+    <string name="equalizer_preset_untitled">Préset sans titre</string>
+    <string name="equalizer_preset_name_hint">S\'il est laissé vide, il sera enregistré en tant que \"Préset sans titre\". Un préset portant le même nom sera remplacé.</string>
     <string name="language_english">English</string>
     <string name="language_chinese">中文 (简体)</string>
     <string name="language_hindi">हिंदी</string>

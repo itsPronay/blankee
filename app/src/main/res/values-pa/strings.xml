@@ -51,6 +51,16 @@
     <string name="theme_light">ਲਾਇਟ</string>
     <string name="theme_dark">ਡਾਰਕ</string>
     <string name="theme_auto">ਆਟੋ</string>
+    <string name="settings_section_sound">ਆਵਾਜ਼</string>
+    <string name="settings_equalizer">ਇਕੁਅਲਾਈਜ਼ਰ</string>
+    <string name="settings_equalizer_hint">ਆਪਣੇ ਹੈੱਡਫ਼ੋਨ ਜਾਂ ਸਪੀਕਰ ਲਈ ਬੇਸ, ਮਿਡ ਅਤੇ ਟ੍ਰੈਬਲ ਨੂੰ ਵਿਵਸਥਿਤ ਕਰੋ।</string>
+    <string name="equalizer_unavailable">ਇਸ ਡਿਵਾਈਸ \'ਤੇ ਇਕੁਅਲਾਈਜ਼ਰ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।</string>
+    <string name="equalizer_enable">ਇਕੁਅਲਾਈਜ਼ਰ ਚਾਲੂ ਕਰੋ</string>
+    <string name="equalizer_reset">ਰੀਸੈੱਟ ਕਰੋ</string>
+    <string name="equalizer_save_preset">ਪ੍ਰੀਸੈਟ ਸੰਭਾਲੋ</string>
+    <string name="equalizer_save_preset_dialog_title">ਇਕੁਅਲਾਈਜ਼ਰ ਪ੍ਰੀਸੈਟ ਸੰਭਾਲੋ</string>
+    <string name="equalizer_preset_untitled">ਬਿਨਾਂ ਨਾਮ ਪ੍ਰੀਸੈਟ</string>
+    <string name="equalizer_preset_name_hint">ਖਾਲੀ ਛੱਡਣ \'ਤੇ ਇਸਨੂੰ \"ਬਿਨਾਂ ਨਾਮ ਪ੍ਰੀਸੈਟ\" ਵਜੋਂ ਸੰਭਾਲਿਆ ਜਾਵੇਗਾ। ਉਸੇ ਨਾਮ ਵਾਲਾ ਪ੍ਰੀਸੈਟ ਬਦਲ ਦਿੱਤਾ ਜਾਵੇਗਾ।</string>
     <string name="language_english">English</string>
     <string name="language_chinese">中文 (简体)</string>
     <string name="language_hindi">हिंदी</string>
