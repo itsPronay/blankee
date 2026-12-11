@@ -1,5 +1,6 @@
 package com.pronaycoding.blankee.core.datastore
 
+import com.pronaycoding.blankee.core.model.EqualizerPreset
 import kotlinx.coroutines.flow.Flow
 
 /**
@@ -8,6 +9,7 @@ import kotlinx.coroutines.flow.Flow
  * This interface provides access to user preferences stored in DataStore, including:
  * - Theme mode (light/dark/system)
  * - Language/locale settings
+ * - Equalizer state, band levels and presets
  * - App usage tracking (launch count)
  * - UI prompt display state
  *
@@ -71,6 +73,24 @@ interface PreferenceManagerRepository {
      * @param tag The BCP 47 language tag to set
      */
     suspend fun setLanguageTag(tag: String)
+
+    /** Returns whether the equalizer is enabled. */
+    fun getEqualizerEnabledBlocking(defaultValue: Boolean): Boolean
+
+    /** Enables or disables the equalizer. */
+    suspend fun setEqualizerEnabled(enabled: Boolean)
+
+    /** Returns the saved level of each equalizer band in millibels, or an empty list if never saved. */
+    fun getEqualizerBandLevelsBlocking(): List<Int>
+
+    /** Stores the level of each equalizer band in millibels. */
+    suspend fun setEqualizerBandLevels(levels: List<Int>)
+
+    /** Returns the user's saved equalizer presets, or an empty list if there are none. */
+    fun getEqualizerPresetsBlocking(): List<EqualizerPreset>
+
+    /** Stores the user's equalizer presets, replacing the saved list. */
+    suspend fun setEqualizerPresets(presets: List<EqualizerPreset>)
 
     /**
      * Increments and returns the app launch count.

@@ -51,6 +51,16 @@
     <string name="theme_light">روشن</string>
     <string name="theme_dark">تاریک</string>
     <string name="theme_auto">خودکار</string>
+    <string name="settings_section_sound">صدا</string>
+    <string name="settings_equalizer">اکولایزر</string>
+    <string name="settings_equalizer_hint">صدای بم، میانی و زیر را برای هدفون یا بلندگوی خود تنظیم کنید.</string>
+    <string name="equalizer_unavailable">اکولایزر در این دستگاه در دسترس نیست.</string>
+    <string name="equalizer_enable">فعال‌سازی اکولایزر</string>
+    <string name="equalizer_reset">بازنشانی</string>
+    <string name="equalizer_save_preset">ذخیره پیش‌تنظیم</string>
+    <string name="equalizer_save_preset_dialog_title">ذخیره پیش‌تنظیم اکولایزر</string>
+    <string name="equalizer_preset_untitled">پیش‌تنظیم بدون عنوان</string>
+    <string name="equalizer_preset_name_hint">اگر خالی بماند، با نام \"پیش‌تنظیم بدون عنوان\" ذخیره می‌شود. پیش‌تنظیمی با همین نام جایگزین می‌شود.</string>
     <string name="language_english">English</string>
     <string name="language_chinese">中文 (简体)</string>
     <string name="language_hindi">हिंदी</string>

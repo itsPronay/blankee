@@ -65,6 +65,16 @@
     <string name="theme_auto">Auto</string>
     <string name="theme_amoled">AMOLED Dark</string>
     <string name="settings_accent_color">Accent color</string>
+    <string name="settings_section_sound">Sound</string>
+    <string name="settings_equalizer">Equalizer</string>
+    <string name="settings_equalizer_hint">Adjust bass, mids and treble for your headphones or speaker.</string>
+    <string name="equalizer_unavailable">Equalizer is not available on this device.</string>
+    <string name="equalizer_enable">Enable equalizer</string>
+    <string name="equalizer_reset">Reset</string>
+    <string name="equalizer_save_preset">Save preset</string>
+    <string name="equalizer_save_preset_dialog_title">Save equalizer preset</string>
+    <string name="equalizer_preset_untitled">Untitled preset</string>
+    <string name="equalizer_preset_name_hint">If left empty, it will be saved as \"Untitled preset\". A preset with the same name is replaced.</string>
     <string name="language_english">English</string>
     <string name="language_chinese">中文 (简体)</string>
     <string name="language_hindi">हिंदी</string>

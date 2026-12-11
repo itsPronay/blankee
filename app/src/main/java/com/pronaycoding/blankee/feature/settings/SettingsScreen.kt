@@ -6,6 +6,7 @@ package com.pronaycoding.blankee.feature.settings
  * Displays app preferences and configuration options:
  * - Theme selection (Light/Dark/System)
  * - Language selection (English, Hindi, Bengali, Spanish, System)
+ * - Equalizer (bottom sheet with band sliders and presets)
  * - About section (app info, attribution, links)
  * - Privacy & Legal (privacy policy, open source attribution)
  *
@@ -18,6 +19,7 @@ package com.pronaycoding.blankee.feature.settings
  * State management via [SettingsViewModel]:
  * - Theme preference
  * - Language preference
+ * - Equalizer settings
  *
  * @see SettingsViewModel for screen state and business logic
  * @see PreferenceManagerRepository for preference persistence
@@ -54,6 +56,7 @@ import androidx.compose.material.icons.filled.ArrowDropDown
 import androidx.compose.material.icons.filled.BugReport
 import androidx.compose.material.icons.filled.Gavel
 import androidx.compose.material.icons.filled.Check
+import androidx.compose.material.icons.filled.Equalizer
 import androidx.compose.material.icons.filled.Brush
 import androidx.compose.material.icons.filled.Language
 import androidx.compose.material.icons.filled.OpenInNew
@@ -85,6 +88,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -110,6 +114,7 @@ import com.pronaycoding.blankee.core.common.util.SnackbarController
 import com.pronaycoding.blankee.core.common.util.findActivity
 import com.pronaycoding.blankee.core.common.util.openExternalUrl
 import com.pronaycoding.blankee.core.common.util.shareApp
+import com.pronaycoding.blankee.core.model.EqualizerPreset
 import org.koin.androidx.compose.koinViewModel
 import org.koin.compose.koinInject
 
@@ -122,6 +127,9 @@ fun SettingsScreenRoute(
     val amoledDark by viewModel.amoledDark.collectAsStateWithLifecycle()
     val selectedLanguage by viewModel.selectedLanguage.collectAsStateWithLifecycle()
     val accentColor by viewModel.accentColor.collectAsStateWithLifecycle()
+    val equalizerEnabled by viewModel.equalizerEnabled.collectAsStateWithLifecycle()
+    val equalizerBandLevels by viewModel.equalizerBandLevels.collectAsStateWithLifecycle()
+    val equalizerPresets by viewModel.equalizerPresets.collectAsStateWithLifecycle()
 
     SettingsScreen(
         selectedTheme = selectedTheme,
@@ -135,6 +143,19 @@ fun SettingsScreenRoute(
         updateTheme = viewModel::updateTheme,
         updateAmoledDark = viewModel::updateAmoledDark,
         updateLanguage = viewModel::updateLanguage,
+        equalizerAvailable = viewModel.equalizerAvailable,
+        equalizerEnabled = equalizerEnabled,
+        equalizerBandFrequencies = viewModel.equalizerBandFrequencies,
+        equalizerLevelRange = viewModel.equalizerLevelRange,
+        equalizerBandLevels = equalizerBandLevels,
+        equalizerPresets = equalizerPresets,
+        updateEqualizerEnabled = viewModel::updateEqualizerEnabled,
+        previewEqualizerBandLevel = viewModel::previewEqualizerBandLevel,
+        saveEqualizerBandLevels = viewModel::saveEqualizerBandLevels,
+        resetEqualizer = viewModel::resetEqualizer,
+        saveEqualizerPreset = viewModel::saveEqualizerPreset,
+        applyEqualizerPreset = viewModel::applyEqualizerPreset,
+        deleteEqualizerPreset = viewModel::deleteEqualizerPreset,
     )
 }
 
@@ -151,11 +172,25 @@ fun SettingsScreen(
     updateTheme: (String) -> Unit,
     updateAmoledDark: (Boolean) -> Unit,
     updateLanguage: (String) -> Unit,
+    equalizerAvailable: Boolean,
+    equalizerEnabled: Boolean,
+    equalizerBandFrequencies: List<Int>,
+    equalizerLevelRange: IntRange,
+    equalizerBandLevels: List<Int>,
+    equalizerPresets: List<EqualizerPreset>,
+    updateEqualizerEnabled: (Boolean) -> Unit,
+    previewEqualizerBandLevel: (Int, Int) -> Unit,
+    saveEqualizerBandLevels: () -> Unit,
+    resetEqualizer: () -> Unit,
+    saveEqualizerPreset: (String) -> Unit,
+    applyEqualizerPreset: (EqualizerPreset) -> Unit,
+    deleteEqualizerPreset: (EqualizerPreset) -> Unit,
     onBackPressed: () -> Unit,
 ) {
     val context = LocalContext.current
     val scheme = MaterialTheme.colorScheme
     val snackbarController = koinInject<SnackbarController>()
+    var showEqualizerSheet by rememberSaveable { mutableStateOf(false) }
 
     Scaffold(
         modifier = Modifier.fillMaxSize(),
@@ -448,6 +483,38 @@ fun SettingsScreen(
             Spacer(modifier = Modifier.height(24.dp))
 
             Text(
+                text = stringResource(R.string.settings_section_sound),
+                style = MaterialTheme.typography.labelLarge,
+                color = scheme.primary,
+                modifier = Modifier.padding(start = 4.dp, bottom = 2.dp, top = 4.dp),
+            )
+
+            Card(
+                modifier = Modifier.fillMaxWidth(),
+                shape = MaterialTheme.shapes.extraLarge,
+                colors =
+                    CardDefaults.cardColors(
+                        containerColor = scheme.surfaceContainerLow,
+                    ),
+                elevation = CardDefaults.cardElevation(defaultElevation = 0.dp),
+            ) {
+                SettingActionRow(
+                    icon = Icons.Default.Equalizer,
+                    title = stringResource(R.string.settings_equalizer),
+                    subtitle = stringResource(R.string.settings_equalizer_hint),
+                    onClick = {
+                        if (equalizerAvailable) {
+                            showEqualizerSheet = true
+                        } else {
+                            snackbarController.show(context.getString(R.string.equalizer_unavailable))
+                        }
+                    },
+                )
+            }
+
+            Spacer(modifier = Modifier.height(24.dp))
+
+            Text(
                 text = stringResource(R.string.settings_section_others),
                 style = MaterialTheme.typography.labelLarge,
                 color = scheme.primary,
@@ -498,6 +565,23 @@ fun SettingsScreen(
             )
         }
     }
+
+    EqualizerSheet(
+        showEqualizerSheet = showEqualizerSheet,
+        setEqualizerSheetFalse = { showEqualizerSheet = false },
+        equalizerEnabled = equalizerEnabled,
+        equalizerBandFrequencies = equalizerBandFrequencies,
+        equalizerLevelRange = equalizerLevelRange,
+        equalizerBandLevels = equalizerBandLevels,
+        equalizerPresets = equalizerPresets,
+        updateEqualizerEnabled = updateEqualizerEnabled,
+        previewEqualizerBandLevel = previewEqualizerBandLevel,
+        saveEqualizerBandLevels = saveEqualizerBandLevels,
+        resetEqualizer = resetEqualizer,
+        saveEqualizerPreset = saveEqualizerPreset,
+        applyEqualizerPreset = applyEqualizerPreset,
+        deleteEqualizerPreset = deleteEqualizerPreset,
+    )
 }
 
 @Composable

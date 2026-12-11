@@ -51,6 +51,16 @@
     <string name="theme_light">浅色</string>
     <string name="theme_dark">深色</string>
     <string name="theme_auto">自动</string>
+    <string name="settings_section_sound">声音</string>
+    <string name="settings_equalizer">均衡器</string>
+    <string name="settings_equalizer_hint">为耳机或扬声器调节低音、中音和高音。</string>
+    <string name="equalizer_unavailable">此设备不支持均衡器。</string>
+    <string name="equalizer_enable">启用均衡器</string>
+    <string name="equalizer_reset">重置</string>
+    <string name="equalizer_save_preset">保存预设</string>
+    <string name="equalizer_save_preset_dialog_title">保存均衡器预设</string>
+    <string name="equalizer_preset_untitled">未命名预设</string>
+    <string name="equalizer_preset_name_hint">如果留空，将被保存为“未命名预设”。同名预设将被替换。</string>
     <string name="language_english">English</string>
     <string name="language_chinese">中文 (简体)</string>
     <string name="language_hindi">हिंदी</string>
