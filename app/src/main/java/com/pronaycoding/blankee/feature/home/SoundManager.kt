@@ -13,6 +13,7 @@ import androidx.media3.common.Player
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.datasource.RawResourceDataSource
 import androidx.media3.exoplayer.ExoPlayer
+import com.pronaycoding.blankee.core.service.playback.EqualizerManager
 import java.io.File
 
 /**
@@ -36,11 +37,13 @@ import java.io.File
  * Use this class from the main/UI thread only.
  *
  * @param context The application context used for resource access and player creation
+ * @param equalizerManager Provides the audio session the equalizer is attached to
  *
  * @see GlobalPlaybackState for overall app playback state management
  */
 class SoundManager(
     private val context: Context,
+    private val equalizerManager: Lazy<EqualizerManager>,
 ) {
     private val mediaPlayers = mutableMapOf<Int, ExoPlayer>()
     private val customMediaPlayers = mutableMapOf<Int, ExoPlayer>()
@@ -67,6 +70,7 @@ class SoundManager(
      * Creates an ExoPlayer that loops [uri] forever and does NOT take audio focus,
      * so multiple sounds can play at the same time.
      */
+    @androidx.annotation.OptIn(UnstableApi::class)
     private fun createLoopingPlayer(
         uri: Uri,
         label: String,
@@ -94,6 +98,7 @@ class SoundManager(
             },
         )
 
+        player.setAudioSessionId(equalizerManager.value.audioSessionId)
         player.setMediaItem(MediaItem.fromUri(uri))
         player.repeatMode = Player.REPEAT_MODE_ONE
         player.volume = 1f

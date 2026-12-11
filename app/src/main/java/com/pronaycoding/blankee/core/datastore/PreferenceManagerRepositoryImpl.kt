@@ -11,6 +11,8 @@ import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import com.pronaycoding.blankee.core.common.Constants.LANGUAGE_TAG_SYSTEM
+import com.pronaycoding.blankee.core.common.EqualizerPresetJson
+import com.pronaycoding.blankee.core.model.EqualizerPreset
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
@@ -117,6 +119,43 @@ class PreferenceManagerRepositoryImpl(
         }
     }
 
+    override fun getEqualizerEnabledBlocking(defaultValue: Boolean): Boolean =
+        runBlocking {
+            appContext.dataStore.data.first()[Keys.equalizerEnabled] ?: defaultValue
+        }
+
+    override suspend fun setEqualizerEnabled(enabled: Boolean) {
+        appContext.dataStore.edit { prefs ->
+            prefs[Keys.equalizerEnabled] = enabled
+        }
+    }
+
+    override fun getEqualizerBandLevelsBlocking(): List<Int> =
+        runBlocking {
+            appContext.dataStore.data.first()[Keys.equalizerBandLevels]
+                ?.split(",")
+                ?.mapNotNull { it.toIntOrNull() }
+                .orEmpty()
+        }
+
+    override suspend fun setEqualizerBandLevels(levels: List<Int>) {
+        appContext.dataStore.edit { prefs ->
+            prefs[Keys.equalizerBandLevels] = levels.joinToString(",")
+        }
+    }
+
+    override fun getEqualizerPresetsBlocking(): List<EqualizerPreset> =
+        runBlocking {
+            val json = appContext.dataStore.data.first()[Keys.equalizerPresets].orEmpty()
+            runCatching { EqualizerPresetJson.jsonToPresets(json) }.getOrDefault(emptyList())
+        }
+
+    override suspend fun setEqualizerPresets(presets: List<EqualizerPreset>) {
+        appContext.dataStore.edit { prefs ->
+            prefs[Keys.equalizerPresets] = EqualizerPresetJson.presetsToJson(presets)
+        }
+    }
+
     /**
      * Atomically increments the launch count by 1 and returns the new value.
      *
@@ -218,6 +257,9 @@ class PreferenceManagerRepositoryImpl(
         val amoledDark: Preferences.Key<Boolean> = booleanPreferencesKey("amoled_dark")
         val accentColor: Preferences.Key<String> = stringPreferencesKey("accent_color")
         val languageTag: Preferences.Key<String> = stringPreferencesKey("app_language_tag")
+        val equalizerEnabled: Preferences.Key<Boolean> = booleanPreferencesKey("equalizer_enabled")
+        val equalizerBandLevels: Preferences.Key<String> = stringPreferencesKey("equalizer_band_levels")
+        val equalizerPresets: Preferences.Key<String> = stringPreferencesKey("equalizer_presets")
         val launchCount: Preferences.Key<Int> = intPreferencesKey("launch_count")
         val enjoyPromptShown: Preferences.Key<Boolean> = booleanPreferencesKey("enjoy_prompt_shown")
         val notificationPrimerShown: Preferences.Key<Boolean> =
