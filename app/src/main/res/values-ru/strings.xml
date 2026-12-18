@@ -51,6 +51,16 @@
     <string name="theme_light">Светлая</string>
     <string name="theme_dark">Тёмная</string>
     <string name="theme_auto">Авто</string>
+    <string name="settings_section_sound">Звук</string>
+    <string name="settings_equalizer">Эквалайзер</string>
+    <string name="settings_equalizer_hint">Настройте низкие, средние и высокие частоты для наушников или динамика.</string>
+    <string name="equalizer_unavailable">Эквалайзер недоступен на этом устройстве.</string>
+    <string name="equalizer_enable">Включить эквалайзер</string>
+    <string name="equalizer_reset">Сбросить</string>
+    <string name="equalizer_save_preset">Сохранить пресет</string>
+    <string name="equalizer_save_preset_dialog_title">Сохранить пресет эквалайзера</string>
+    <string name="equalizer_preset_untitled">Пресет без названия</string>
+    <string name="equalizer_preset_name_hint">Если оставить пустым, будет сохранён как \"Пресет без названия\". Пресет с таким же названием будет заменён.</string>
     <string name="language_english">English</string>
     <string name="language_chinese">中文 (简体)</string>
     <string name="language_hindi">हिंदी</string>

@@ -51,6 +51,16 @@
     <string name="theme_light">라이트</string>
     <string name="theme_dark">다크</string>
     <string name="theme_auto">자동</string>
+    <string name="settings_section_sound">소리</string>
+    <string name="settings_equalizer">이퀄라이저</string>
+    <string name="settings_equalizer_hint">헤드폰이나 스피커에 맞게 저음, 중음, 고음을 조정하세요.</string>
+    <string name="equalizer_unavailable">이 기기에서는 이퀄라이저를 사용할 수 없습니다.</string>
+    <string name="equalizer_enable">이퀄라이저 사용</string>
+    <string name="equalizer_reset">재설정</string>
+    <string name="equalizer_save_preset">프리셋 저장</string>
+    <string name="equalizer_save_preset_dialog_title">이퀄라이저 프리셋 저장</string>
+    <string name="equalizer_preset_untitled">제목 없는 프리셋</string>
+    <string name="equalizer_preset_name_hint">비워두면 \"제목 없는 프리셋\"으로 저장됩니다. 같은 이름의 프리셋은 대체됩니다.</string>
     <string name="language_english">English</string>
     <string name="language_chinese">中文 (简体)</string>
     <string name="language_hindi">हिंदी</string>

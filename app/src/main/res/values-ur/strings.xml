@@ -51,6 +51,16 @@
     <string name="theme_light">لائٹ</string>
     <string name="theme_dark">ڈارک</string>
     <string name="theme_auto">خودکار</string>
+    <string name="settings_section_sound">آواز</string>
+    <string name="settings_equalizer">ایکولائزر</string>
+    <string name="settings_equalizer_hint">اپنے ہیڈ فون یا اسپیکر کے لیے باس، مڈ اور ٹریبل کو ایڈجسٹ کریں۔</string>
+    <string name="equalizer_unavailable">اس ڈیوائس پر ایکولائزر دستیاب نہیں ہے۔</string>
+    <string name="equalizer_enable">ایکولائزر فعال کریں</string>
+    <string name="equalizer_reset">ری سیٹ کریں</string>
+    <string name="equalizer_save_preset">پری سیٹ محفوظ کریں</string>
+    <string name="equalizer_save_preset_dialog_title">ایکولائزر پری سیٹ محفوظ کریں</string>
+    <string name="equalizer_preset_untitled">بلا عنوان پری سیٹ</string>
+    <string name="equalizer_preset_name_hint">خالی چھوڑنے پر اسے \"بلا عنوان پری سیٹ\" کے طور پر محفوظ کیا جائے گا۔ اسی نام کا پری سیٹ تبدیل کر دیا جائے گا۔</string>
     <string name="language_english">English</string>
     <string name="language_chinese">中文 (简体)</string>
     <string name="language_hindi">हिंदी</string>

@@ -51,6 +51,16 @@
     <string name="theme_light">Claro</string>
     <string name="theme_dark">Escuro</string>
     <string name="theme_auto">Auto</string>
+    <string name="settings_section_sound">Som</string>
+    <string name="settings_equalizer">Equalizador</string>
+    <string name="settings_equalizer_hint">Ajuste graves, médios e agudos para seus fones de ouvido ou alto-falante.</string>
+    <string name="equalizer_unavailable">O equalizador não está disponível neste dispositivo.</string>
+    <string name="equalizer_enable">Ativar equalizador</string>
+    <string name="equalizer_reset">Redefinir</string>
+    <string name="equalizer_save_preset">Salvar predefinição</string>
+    <string name="equalizer_save_preset_dialog_title">Salvar predefinição do equalizador</string>
+    <string name="equalizer_preset_untitled">Predefinição sem título</string>
+    <string name="equalizer_preset_name_hint">Se deixado em branco, será salva como \"Predefinição sem título\". Uma predefinição com o mesmo nome será substituída.</string>
     <string name="language_english">English</string>
     <string name="language_chinese">中文 (简体)</string>
     <string name="language_hindi">हिंदी</string>

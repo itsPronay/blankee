@@ -51,6 +51,16 @@
     <string name="theme_light">Terang</string>
     <string name="theme_dark">Gelap</string>
     <string name="theme_auto">Auto</string>
+    <string name="settings_section_sound">Suara</string>
+    <string name="settings_equalizer">Equalizer</string>
+    <string name="settings_equalizer_hint">Atur bass, mid, dan treble untuk headphone atau speaker Anda.</string>
+    <string name="equalizer_unavailable">Equalizer tidak tersedia di perangkat ini.</string>
+    <string name="equalizer_enable">Aktifkan equalizer</string>
+    <string name="equalizer_reset">Setel ulang</string>
+    <string name="equalizer_save_preset">Simpan preset</string>
+    <string name="equalizer_save_preset_dialog_title">Simpan preset equalizer</string>
+    <string name="equalizer_preset_untitled">Preset tanpa judul</string>
+    <string name="equalizer_preset_name_hint">Jika dibiarkan kosong, akan disimpan sebagai \"Preset tanpa judul\". Preset dengan nama yang sama akan diganti.</string>
     <string name="language_english">English</string>
     <string name="language_chinese">中文 (简体)</string>
     <string name="language_hindi">हिंदी</string>

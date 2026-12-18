@@ -51,6 +51,16 @@
     <string name="theme_light">Sáng</string>
     <string name="theme_dark">Tối</string>
     <string name="theme_auto">Tự động</string>
+    <string name="settings_section_sound">Âm thanh</string>
+    <string name="settings_equalizer">Bộ chỉnh âm</string>
+    <string name="settings_equalizer_hint">Điều chỉnh âm trầm, âm trung và âm cao cho tai nghe hoặc loa của bạn.</string>
+    <string name="equalizer_unavailable">Bộ chỉnh âm không khả dụng trên thiết bị này.</string>
+    <string name="equalizer_enable">Bật bộ chỉnh âm</string>
+    <string name="equalizer_reset">Đặt lại</string>
+    <string name="equalizer_save_preset">Lưu cài đặt sẵn</string>
+    <string name="equalizer_save_preset_dialog_title">Lưu cài đặt sẵn bộ chỉnh âm</string>
+    <string name="equalizer_preset_untitled">Cài đặt sẵn chưa đặt tên</string>
+    <string name="equalizer_preset_name_hint">Nếu để trống, sẽ được lưu là \"Cài đặt sẵn chưa đặt tên\". Cài đặt sẵn có cùng tên sẽ bị thay thế.</string>
     <string name="language_english">English</string>
     <string name="language_chinese">中文 (简体)</string>
     <string name="language_hindi">हिंदी</string>

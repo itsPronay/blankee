@@ -51,6 +51,16 @@
     <string name="theme_light">فاتح</string>
     <string name="theme_dark">داكن</string>
     <string name="theme_auto">تلقائي</string>
+    <string name="settings_section_sound">الصوت</string>
+    <string name="settings_equalizer">المعادل الصوتي</string>
+    <string name="settings_equalizer_hint">اضبط الجهير والترددات المتوسطة والحادة لسماعاتك أو مكبر الصوت.</string>
+    <string name="equalizer_unavailable">المعادل الصوتي غير متوفر على هذا الجهاز.</string>
+    <string name="equalizer_enable">تفعيل المعادل الصوتي</string>
+    <string name="equalizer_reset">إعادة تعيين</string>
+    <string name="equalizer_save_preset">حفظ الإعداد المسبق</string>
+    <string name="equalizer_save_preset_dialog_title">حفظ إعداد مسبق للمعادل الصوتي</string>
+    <string name="equalizer_preset_untitled">إعداد مسبق بدون عنوان</string>
+    <string name="equalizer_preset_name_hint">إذا تُرك فارغاً، سيتم حفظه باسم \"إعداد مسبق بدون عنوان\". يتم استبدال الإعداد المسبق الذي يحمل الاسم نفسه.</string>
     <string name="language_english">English</string>
     <string name="language_chinese">中文 (简体)</string>
     <string name="language_hindi">हिंदी</string>

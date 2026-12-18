@@ -51,6 +51,16 @@
     <string name="theme_light">สว่าง</string>
     <string name="theme_dark">มืด</string>
     <string name="theme_auto">อัตโนมัติ</string>
+    <string name="settings_section_sound">เสียง</string>
+    <string name="settings_equalizer">อีควอไลเซอร์</string>
+    <string name="settings_equalizer_hint">ปรับเสียงเบส เสียงกลาง และเสียงแหลมให้เหมาะกับหูฟังหรือลำโพงของคุณ</string>
+    <string name="equalizer_unavailable">อีควอไลเซอร์ไม่พร้อมใช้งานบนอุปกรณ์นี้</string>
+    <string name="equalizer_enable">เปิดใช้อีควอไลเซอร์</string>
+    <string name="equalizer_reset">รีเซ็ต</string>
+    <string name="equalizer_save_preset">บันทึกพรีเซ็ต</string>
+    <string name="equalizer_save_preset_dialog_title">บันทึกพรีเซ็ตอีควอไลเซอร์</string>
+    <string name="equalizer_preset_untitled">พรีเซ็ตไม่มีชื่อ</string>
+    <string name="equalizer_preset_name_hint">หากเว้นว่างไว้ จะบันทึกเป็น \"พรีเซ็ตไม่มีชื่อ\" พรีเซ็ตที่มีชื่อเดียวกันจะถูกแทนที่</string>
     <string name="language_english">English</string>
     <string name="language_chinese">中文 (简体)</string>
     <string name="language_hindi">हिंदी</string>

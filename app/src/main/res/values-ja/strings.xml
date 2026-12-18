@@ -51,6 +51,16 @@
     <string name="theme_light">ライト</string>
     <string name="theme_dark">ダーク</string>
     <string name="theme_auto">自動</string>
+    <string name="settings_section_sound">サウンド</string>
+    <string name="settings_equalizer">イコライザー</string>
+    <string name="settings_equalizer_hint">ヘッドホンやスピーカーに合わせて、低音・中音・高音を調整します。</string>
+    <string name="equalizer_unavailable">この端末ではイコライザーを利用できません。</string>
+    <string name="equalizer_enable">イコライザーを有効にする</string>
+    <string name="equalizer_reset">リセット</string>
+    <string name="equalizer_save_preset">プリセットを保存</string>
+    <string name="equalizer_save_preset_dialog_title">イコライザーのプリセットを保存</string>
+    <string name="equalizer_preset_untitled">無題のプリセット</string>
+    <string name="equalizer_preset_name_hint">空の場合は「無題のプリセット」として保存されます。同じ名前のプリセットは置き換えられます。</string>
     <string name="language_english">English</string>
     <string name="language_chinese">中文 (简体)</string>
     <string name="language_hindi">हिंदी</string>

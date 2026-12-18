@@ -51,6 +51,16 @@
     <string name="theme_light">ஒளி</string>
     <string name="theme_dark">இருண்ட</string>
     <string name="theme_auto">தானியங்கி</string>
+    <string name="settings_section_sound">ஒலி</string>
+    <string name="settings_equalizer">ஈக்வலைசர்</string>
+    <string name="settings_equalizer_hint">உங்கள் ஹெட்ஃபோன் அல்லது ஸ்பீக்கருக்கு ஏற்ப பேஸ், மிட் மற்றும் ட்ரெபிளை சரிசெய்யவும்.</string>
+    <string name="equalizer_unavailable">இந்தச் சாதனத்தில் ஈக்வலைசர் கிடைக்கவில்லை.</string>
+    <string name="equalizer_enable">ஈக்வலைசரை இயக்கு</string>
+    <string name="equalizer_reset">மீட்டமை</string>
+    <string name="equalizer_save_preset">முன்பே அமைப்பைச் சேமி</string>
+    <string name="equalizer_save_preset_dialog_title">ஈக்வலைசர் முன்பே அமைப்பைச் சேமி</string>
+    <string name="equalizer_preset_untitled">பெயரிடப்படாத முன்பே அமைப்பு</string>
+    <string name="equalizer_preset_name_hint">காலியாக விட்டால், இது \"பெயரிடப்படாத முன்பே அமைப்பு\" எனச் சேமிக்கப்படும். அதே பெயருள்ள முன்பே அமைப்பு மாற்றப்படும்.</string>
     <string name="language_english">English</string>
     <string name="language_chinese">中文 (简体)</string>
     <string name="language_hindi">हिंदी</string>

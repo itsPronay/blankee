@@ -51,6 +51,16 @@
     <string name="theme_light">Açık</string>
     <string name="theme_dark">Koyu</string>
     <string name="theme_auto">Auto</string>
+    <string name="settings_section_sound">Ses</string>
+    <string name="settings_equalizer">Ekolayzır</string>
+    <string name="settings_equalizer_hint">Kulaklığınız veya hoparlörünüz için bas, orta ve tiz seviyelerini ayarlayın.</string>
+    <string name="equalizer_unavailable">Ekolayzır bu cihazda kullanılamıyor.</string>
+    <string name="equalizer_enable">Ekolayzırı etkinleştir</string>
+    <string name="equalizer_reset">Sıfırla</string>
+    <string name="equalizer_save_preset">Ön ayarı kaydet</string>
+    <string name="equalizer_save_preset_dialog_title">Ekolayzır ön ayarını kaydet</string>
+    <string name="equalizer_preset_untitled">Başlıksız ön ayar</string>
+    <string name="equalizer_preset_name_hint">Boş bırakılırsa \"Başlıksız ön ayar\" olarak kaydedilir. Aynı ada sahip ön ayarın üzerine yazılır.</string>
     <string name="language_english">English</string>
     <string name="language_chinese">中文 (简体)</string>
     <string name="language_hindi">हिंदी</string>

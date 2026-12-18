@@ -51,6 +51,16 @@
     <string name="theme_light">হালকা</string>
     <string name="theme_dark">গাঢ়</string>
     <string name="theme_auto">স্বয়ংক্রিয়</string>
+    <string name="settings_section_sound">শব্দ</string>
+    <string name="settings_equalizer">ইকুয়ালাইজার</string>
+    <string name="settings_equalizer_hint">আপনার হেডফোন বা স্পিকারের জন্য বেস, মিড এবং ট্রেবল সামঞ্জস্য করুন।</string>
+    <string name="equalizer_unavailable">এই ডিভাইসে ইকুয়ালাইজার উপলব্ধ নেই।</string>
+    <string name="equalizer_enable">ইকুয়ালাইজার চালু করুন</string>
+    <string name="equalizer_reset">রিসেট</string>
+    <string name="equalizer_save_preset">প্রিসেট সংরক্ষণ করুন</string>
+    <string name="equalizer_save_preset_dialog_title">ইকুয়ালাইজার প্রিসেট সংরক্ষণ করুন</string>
+    <string name="equalizer_preset_untitled">শিরোনামহীন প্রিসেট</string>
+    <string name="equalizer_preset_name_hint">খালি রাখলে এটি \"শিরোনামহীন প্রিসেট\" নামে সংরক্ষিত হবে। একই নামের প্রিসেট প্রতিস্থাপিত হবে।</string>
     <string name="language_english">English</string>
     <string name="language_bengali">বাংলা</string>
     <string name="language_hindi">हिंदी</string>
