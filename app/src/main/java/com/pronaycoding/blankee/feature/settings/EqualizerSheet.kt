@@ -361,11 +361,17 @@ private fun EqualizerPresetItem(
     }
 }
 
+@Composable
 private fun formatBandFrequency(hz: Int): String =
     when {
-        hz < 1000 -> "$hz Hz"
-        hz % 1000 == 0 -> "${hz / 1000} kHz"
-        else -> "%.1f kHz".format(hz / 1000f)
+        hz < 1000 -> stringResource(R.string.equalizer_hz_format, hz.toString())
+        hz % 1000 == 0 -> stringResource(R.string.equalizer_khz_format, (hz / 1000).toString())
+        else -> stringResource(R.string.equalizer_khz_format, "%.1f".format(hz / 1000f))
     }
 
-private fun formatBandLevel(millibels: Int): String = if (millibels == 0) "0 dB" else "%+.1f dB".format(millibels / 100f)
+@Composable
+private fun formatBandLevel(millibels: Int): String =
+    stringResource(
+        R.string.equalizer_db_format,
+        if (millibels == 0) "0" else "%+.1f".format(millibels / 100f),
+    )

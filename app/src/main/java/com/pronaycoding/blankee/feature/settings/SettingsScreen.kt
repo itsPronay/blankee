@@ -360,6 +360,7 @@ fun SettingsScreen(
                         horizontalArrangement = Arrangement.spacedBy(12.dp),
                     ) {
                         AccentColors.forEach { option ->
+                            val label = stringResource(option.labelResId)
                             val selected = option.id == accentColor
                             val swatch = option.color(scheme.background.luminance() < 0.5f)
                             Box(
@@ -375,7 +376,7 @@ fun SettingsScreen(
                                             shape = CircleShape,
                                         ).clickable(role = Role.RadioButton) {
                                             if (!selected) updateAccentColor(option.id)
-                                        }.semantics { this.selected = selected; contentDescription = option.label },
+                                        }.semantics { this.selected = selected; contentDescription = label },
                             ) {
                                 if (selected) {
                                     Icon(
