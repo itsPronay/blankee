@@ -40,6 +40,18 @@
 
     <string name="sound_pink_noise">Ruido rosa</string>
     <string name="sound_white_noise">Ruido blanco</string>
+    <string name="sound_brown_noise">Ruido marrón</string>
+    <string name="sound_green_noise">Ruido verde</string>
+
+    <string name="sound_forest">Bosque</string>
+    <string name="sound_airplane">Avión</string>
+    <string name="sound_fan">Ventilador</string>
+    <string name="sound_laundry_room">Lavandería</string>
+
+    <string name="sound_ambient_synth">Sintetizador ambiental</string>
+    <string name="sound_gentle_guitar">Guitarra suave</string>
+    <string name="sound_lofi_beats">Ritmos lo-fi</string>
+    <string name="sound_warm_piano">Piano cálido</string>
 
     <string name="settings_title">Ajustes</string>
     <string name="settings_section_app_preferences">Preferencias de la aplicación</string>
@@ -51,20 +63,53 @@
     <string name="theme_light">Claro</string>
     <string name="theme_dark">Oscuro</string>
     <string name="theme_auto">Auto</string>
+    <string name="theme_amoled">Oscuro AMOLED</string>
+    <string name="settings_accent_color">Color de énfasis</string>
+    <string name="accent_color_default">Predeterminado</string>
+    <string name="accent_color_red">Rojo</string>
+    <string name="accent_color_pink">Rosa</string>
+    <string name="accent_color_orange">Naranja</string>
+    <string name="accent_color_brown">Marrón</string>
+    <string name="accent_color_yellow">Amarillo</string>
+    <string name="accent_color_green">Verde</string>
+    <string name="accent_color_mint">Menta</string>
+    <string name="accent_color_teal">Verde azulado</string>
+    <string name="accent_color_cyan">Cian</string>
+    <string name="accent_color_indigo">Índigo</string>
+    <string name="accent_color_purple">Morado</string>
     <string name="settings_section_sound">Sonido</string>
     <string name="settings_equalizer">Ecualizador</string>
     <string name="settings_equalizer_hint">Ajusta graves, medios y agudos para tus auriculares o altavoz.</string>
     <string name="equalizer_unavailable">El ecualizador no está disponible en este dispositivo.</string>
     <string name="equalizer_enable">Activar ecualizador</string>
     <string name="equalizer_reset">Restablecer</string>
+    <string name="equalizer_hz_format">%1$s Hz</string>
+    <string name="equalizer_khz_format">%1$s kHz</string>
+    <string name="equalizer_db_format">%1$s dB</string>
     <string name="equalizer_save_preset">Guardar preajuste</string>
     <string name="equalizer_save_preset_dialog_title">Guardar preajuste del ecualizador</string>
     <string name="equalizer_preset_untitled">Preajuste sin título</string>
     <string name="equalizer_preset_name_hint">Si se deja en blanco, se guardará como \"Preajuste sin título\". Un preajuste con el mismo nombre se reemplazará.</string>
     <string name="language_english">English</string>
+    <string name="language_chinese">中文 (简体)</string>
     <string name="language_bengali">বাংলা</string>
+    <string name="language_portuguese">Português</string>
+    <string name="language_tamil">தமிழ்</string>
+    <string name="language_urdu">اردو</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+    <string name="language_japanese">日本語</string>
+    <string name="language_russian">Русский</string>
+    <string name="language_german">Deutsch</string>
+    <string name="language_turkish">Türkçe</string>
+    <string name="language_vietnamese">Tiếng Việt</string>
+    <string name="language_thai">ไทย</string>
+    <string name="language_persian">فارسی</string>
+    <string name="language_punjabi">ਪੰਜਾਬੀ</string>
     <string name="language_hindi">हिंदी</string>
     <string name="language_spanish">Español</string>
+    <string name="language_korean">한국어</string>
+    <string name="language_arabic">العربية</string>
+    <string name="language_french">Français</string>
 
     <string name="add_custom_sound">Añadir sonido personalizado</string>
     <string name="custom_sounds_premium_message">Los sonidos personalizados son parte de Premium. Desbloquéalos con una compra única.</string>
@@ -78,7 +123,11 @@
     <string name="billing_launch_failed">No se pudo abrir la pantalla de compra.</string>
     <string name="billing_restored">Compras restauradas.</string>
     <string name="billing_restore_none">No se encontraron compras activas para esta cuenta.</string>
-    <string name="custom_sound_default_name">Custom %1$d</string>
+    <string name="custom_sound_default_name">Personalizado %1$d</string>
+    <string name="custom_sound_fallback_name">Personalizado</string>
+    <string name="custom_sound_name_dialog_title">Ponle nombre a tu sonido</string>
+    <string name="custom_sound_name_hint">Opcional. Déjalo en blanco para guardarlo como \"Personalizado\".</string>
+    <string name="custom_sound_dialog_add">Añadir</string>
     <string name="sound_added">Sonido añadido: %1$s</string>
     <string name="could_not_add_sound">No se pudo añadir el sonido</string>
     <string name="sounds_reset">Todos los sonidos se restablecieron</string>
@@ -121,11 +170,19 @@
     <string name="preset_name_label">Nombre del preajuste</string>
     <string name="preset_name_hint">Si se deja en blanco, se guardará como \"Mezcla sin título\"</string>
     <string name="preset_dialog_save">Guardar</string>
+    <string name="preset_rename_title">Renombrar preajuste</string>
+    <string name="preset_rename_confirm">Renombrar</string>
     <string name="dialog_cancel">Cancelar</string>
     <string name="timer_dialog_title">Temporizador de sueño</string>
     <string name="timer_dialog_subtitle">Elige cuánto tiempo deben sonar los sonidos</string>
     <string name="timer_custom">Personalizado</string>
+    <string name="timer_custom_hint">Define tu propio tiempo</string>
     <string name="timer_minutes_format">%1$d min</string>
+    <string name="timer_minutes_unit">min</string>
+    <string name="timer_custom_minutes_format">%1$s min</string>
+    <string name="timer_custom_hours_format">%1$s h</string>
+    <string name="timer_unit_minutes">Minutos</string>
+    <string name="timer_unit_hours">Horas</string>
     <string name="timer_start">Iniciar temporizador</string>
     <string name="timer_set">Temporizador configurado para %1$d minutos</string>
     <string name="timer_invalid_input">Ingresa una duración válida para el temporizador</string>
@@ -178,6 +235,8 @@
     <string name="no_share_app_installed">Ninguna aplicación puede compartir este mensaje. Instala una aplicación de mensajería o de redes sociales.</string>
     <string name="settings_report_bug_feature">Reportar un error o solicitar una función</string>
     <string name="settings_report_bug_feature_hint">Abre el repositorio de GitHub para crear un problema.</string>
+    <string name="settings_license">Licencia</string>
+    <string name="settings_license_hint">GNU General Public License v3.0</string>
 
     <string name="empty_string" translatable="false"></string>
 

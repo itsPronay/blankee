@@ -40,6 +40,18 @@
 
     <string name="sound_pink_noise">Rosa Rauschen</string>
     <string name="sound_white_noise">Weißes Rauschen</string>
+    <string name="sound_brown_noise">Braunes Rauschen</string>
+    <string name="sound_green_noise">Grünes Rauschen</string>
+
+    <string name="sound_forest">Wald</string>
+    <string name="sound_airplane">Flugzeug</string>
+    <string name="sound_fan">Ventilator</string>
+    <string name="sound_laundry_room">Waschküche</string>
+
+    <string name="sound_ambient_synth">Ambient-Synthesizer</string>
+    <string name="sound_gentle_guitar">Sanfte Gitarre</string>
+    <string name="sound_lofi_beats">Lo-Fi-Beats</string>
+    <string name="sound_warm_piano">Warmes Klavier</string>
 
     <string name="settings_title">Einstellungen</string>
     <string name="settings_section_app_preferences">App-Einstellungen</string>
@@ -51,12 +63,29 @@
     <string name="theme_light">Hell</string>
     <string name="theme_dark">Dunkel</string>
     <string name="theme_auto">Auto</string>
+    <string name="theme_amoled">AMOLED-Dunkel</string>
+    <string name="settings_accent_color">Akzentfarbe</string>
+    <string name="accent_color_default">Standard</string>
+    <string name="accent_color_red">Rot</string>
+    <string name="accent_color_pink">Rosa</string>
+    <string name="accent_color_orange">Orange</string>
+    <string name="accent_color_brown">Braun</string>
+    <string name="accent_color_yellow">Gelb</string>
+    <string name="accent_color_green">Grün</string>
+    <string name="accent_color_mint">Mint</string>
+    <string name="accent_color_teal">Blaugrün</string>
+    <string name="accent_color_cyan">Cyan</string>
+    <string name="accent_color_indigo">Indigo</string>
+    <string name="accent_color_purple">Lila</string>
     <string name="settings_section_sound">Klang</string>
     <string name="settings_equalizer">Equalizer</string>
     <string name="settings_equalizer_hint">Passe Bass, Mitten und Höhen für deine Kopfhörer oder Lautsprecher an.</string>
     <string name="equalizer_unavailable">Der Equalizer ist auf diesem Gerät nicht verfügbar.</string>
     <string name="equalizer_enable">Equalizer aktivieren</string>
     <string name="equalizer_reset">Zurücksetzen</string>
+    <string name="equalizer_hz_format">%1$s Hz</string>
+    <string name="equalizer_khz_format">%1$s kHz</string>
+    <string name="equalizer_db_format">%1$s dB</string>
     <string name="equalizer_save_preset">Voreinstellung speichern</string>
     <string name="equalizer_save_preset_dialog_title">Equalizer-Voreinstellung speichern</string>
     <string name="equalizer_preset_untitled">Unbenannte Voreinstellung</string>
@@ -95,6 +124,10 @@
     <string name="billing_restored">Käufe wiederhergestellt.</string>
     <string name="billing_restore_none">Keine aktiven Käufe für dieses Konto gefunden.</string>
     <string name="custom_sound_default_name">Benutzerdefiniert %1$d</string>
+    <string name="custom_sound_fallback_name">Benutzerdefiniert</string>
+    <string name="custom_sound_name_dialog_title">Sound benennen</string>
+    <string name="custom_sound_name_hint">Optional. Leer lassen, um als \"Benutzerdefiniert\" zu speichern.</string>
+    <string name="custom_sound_dialog_add">Hinzufügen</string>
     <string name="sound_added">Sound hinzugefügt: %1$s</string>
     <string name="could_not_add_sound">Sound konnte nicht hinzugefügt werden</string>
     <string name="sounds_reset">Alle Sounds zurückgesetzt</string>
@@ -137,11 +170,19 @@
     <string name="preset_name_label">Name der Voreinstellung</string>
     <string name="preset_name_hint">Wenn leer, wird er als "Unbenannter Mix" gespeichert</string>
     <string name="preset_dialog_save">Speichern</string>
+    <string name="preset_rename_title">Voreinstellung umbenennen</string>
+    <string name="preset_rename_confirm">Umbenennen</string>
     <string name="dialog_cancel">Abbrechen</string>
     <string name="timer_dialog_title">Schlaftimer</string>
     <string name="timer_dialog_subtitle">Wähle, wie lange die Klänge abgespielt werden sollen</string>
     <string name="timer_custom">Benutzerdefiniert</string>
+    <string name="timer_custom_hint">Eigene Zeit festlegen</string>
     <string name="timer_minutes_format">%1$d Min.</string>
+    <string name="timer_minutes_unit">Min.</string>
+    <string name="timer_custom_minutes_format">%1$s Min.</string>
+    <string name="timer_custom_hours_format">%1$s Std.</string>
+    <string name="timer_unit_minutes">Minuten</string>
+    <string name="timer_unit_hours">Stunden</string>
     <string name="timer_start">Timer starten</string>
     <string name="timer_set">Timer für %1$d Minuten gesetzt</string>
     <string name="timer_invalid_input">Gültige Timer-Dauer eingeben</string>
@@ -194,6 +235,8 @@
     <string name="no_share_app_installed">Keine App kann diese Nachricht teilen. Bitte installiere eine Nachrichten- oder Social-App.</string>
     <string name="settings_report_bug_feature">Fehler melden oder Feature anfragen</string>
     <string name="settings_report_bug_feature_hint">Öffne das GitHub-Repository, um ein Issue zu erstellen.</string>
+    <string name="settings_license">Lizenz</string>
+    <string name="settings_license_hint">GNU General Public License v3.0</string>
 
     <string name="empty_string" translatable="false"></string>
 

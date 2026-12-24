@@ -40,6 +40,18 @@
 
     <string name="sound_pink_noise">Ruído rosa</string>
     <string name="sound_white_noise">Ruído branco</string>
+    <string name="sound_brown_noise">Ruído marrom</string>
+    <string name="sound_green_noise">Ruído verde</string>
+
+    <string name="sound_forest">Floresta</string>
+    <string name="sound_airplane">Avião</string>
+    <string name="sound_fan">Ventilador</string>
+    <string name="sound_laundry_room">Lavanderia</string>
+
+    <string name="sound_ambient_synth">Sintetizador ambiente</string>
+    <string name="sound_gentle_guitar">Violão suave</string>
+    <string name="sound_lofi_beats">Batidas lo-fi</string>
+    <string name="sound_warm_piano">Piano aconchegante</string>
 
     <string name="settings_title">Configurações</string>
     <string name="settings_section_app_preferences">Preferências do aplicativo</string>
@@ -51,12 +63,29 @@
     <string name="theme_light">Claro</string>
     <string name="theme_dark">Escuro</string>
     <string name="theme_auto">Auto</string>
+    <string name="theme_amoled">Escuro AMOLED</string>
+    <string name="settings_accent_color">Cor de destaque</string>
+    <string name="accent_color_default">Padrão</string>
+    <string name="accent_color_red">Vermelho</string>
+    <string name="accent_color_pink">Rosa</string>
+    <string name="accent_color_orange">Laranja</string>
+    <string name="accent_color_brown">Marrom</string>
+    <string name="accent_color_yellow">Amarelo</string>
+    <string name="accent_color_green">Verde</string>
+    <string name="accent_color_mint">Menta</string>
+    <string name="accent_color_teal">Verde-azulado</string>
+    <string name="accent_color_cyan">Ciano</string>
+    <string name="accent_color_indigo">Índigo</string>
+    <string name="accent_color_purple">Roxo</string>
     <string name="settings_section_sound">Som</string>
     <string name="settings_equalizer">Equalizador</string>
     <string name="settings_equalizer_hint">Ajuste graves, médios e agudos para seus fones de ouvido ou alto-falante.</string>
     <string name="equalizer_unavailable">O equalizador não está disponível neste dispositivo.</string>
     <string name="equalizer_enable">Ativar equalizador</string>
     <string name="equalizer_reset">Redefinir</string>
+    <string name="equalizer_hz_format">%1$s Hz</string>
+    <string name="equalizer_khz_format">%1$s kHz</string>
+    <string name="equalizer_db_format">%1$s dB</string>
     <string name="equalizer_save_preset">Salvar predefinição</string>
     <string name="equalizer_save_preset_dialog_title">Salvar predefinição do equalizador</string>
     <string name="equalizer_preset_untitled">Predefinição sem título</string>
@@ -71,6 +100,16 @@
     <string name="language_bengali">বাংলা</string>
     <string name="language_portuguese">Português</string>
     <string name="language_tamil">தமிழ்</string>
+    <string name="language_urdu">اردو</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+    <string name="language_japanese">日本語</string>
+    <string name="language_russian">Русский</string>
+    <string name="language_german">Deutsch</string>
+    <string name="language_turkish">Türkçe</string>
+    <string name="language_vietnamese">Tiếng Việt</string>
+    <string name="language_thai">ไทย</string>
+    <string name="language_persian">فارسی</string>
+    <string name="language_punjabi">ਪੰਜਾਬੀ</string>
 
     <string name="add_custom_sound">Adicionar som personalizado</string>
     <string name="custom_sounds_premium_message">Sons personalizados fazem parte do Premium. Desbloqueie com uma compra única.</string>
@@ -85,6 +124,10 @@
     <string name="billing_restored">Compras restauradas.</string>
     <string name="billing_restore_none">Nenhuma compra ativa encontrada para esta conta.</string>
     <string name="custom_sound_default_name">Personalizado %1$d</string>
+    <string name="custom_sound_fallback_name">Personalizado</string>
+    <string name="custom_sound_name_dialog_title">Dê um nome ao seu som</string>
+    <string name="custom_sound_name_hint">Opcional. Deixe em branco para salvar como \"Personalizado\".</string>
+    <string name="custom_sound_dialog_add">Adicionar</string>
     <string name="sound_added">Som adicionado: %1$s</string>
     <string name="could_not_add_sound">Não foi possível adicionar o som</string>
     <string name="sounds_reset">Todos os sons redefinidos</string>
@@ -127,11 +170,19 @@
     <string name="preset_name_label">Nome da predefinição</string>
     <string name="preset_name_hint">Se deixado em branco, será salvo como \"Mistura sem título\"</string>
     <string name="preset_dialog_save">Salvar</string>
+    <string name="preset_rename_title">Renomear predefinição</string>
+    <string name="preset_rename_confirm">Renomear</string>
     <string name="dialog_cancel">Cancelar</string>
     <string name="timer_dialog_title">Temporizador de sono</string>
     <string name="timer_dialog_subtitle">Escolha por quanto tempo os sons devem tocar</string>
     <string name="timer_custom">Personalizado</string>
+    <string name="timer_custom_hint">Defina seu próprio tempo</string>
     <string name="timer_minutes_format">%1$d min</string>
+    <string name="timer_minutes_unit">min</string>
+    <string name="timer_custom_minutes_format">%1$s min</string>
+    <string name="timer_custom_hours_format">%1$s h</string>
+    <string name="timer_unit_minutes">Minutos</string>
+    <string name="timer_unit_hours">Horas</string>
     <string name="timer_start">Iniciar temporizador</string>
     <string name="timer_set">Temporizador configurado para %1$d minutos</string>
     <string name="timer_invalid_input">Digite uma duração de temporizador válida</string>
@@ -177,8 +228,15 @@
     <string name="onboarding_next">Próximo</string>
     <string name="onboarding_start">Iniciar</string>
     <string name="settings_section_others">Outros</string>
+    <string name="share_app_title">Compartilhar Blankee</string>
+    <string name="share_app_hint">Compartilhe nosso aplicativo com amigos e familiares.</string>
+    <string name="share_app_chooser_title">Compartilhar Blankee com</string>
+    <string name="share_app_message">Experimente o Blankee para sons relaxantes, foco e sono. Baixe aqui: %1$s</string>
+    <string name="no_share_app_installed">Nenhum aplicativo pode compartilhar esta mensagem. Por favor, instale um aplicativo de mensagens ou rede social.</string>
     <string name="settings_report_bug_feature">Reportar um bug ou solicitar um recurso</string>
     <string name="settings_report_bug_feature_hint">Abra o repositório do GitHub para criar um problema.</string>
+    <string name="settings_license">Licença</string>
+    <string name="settings_license_hint">GNU General Public License v3.0</string>
 
     <string name="empty_string" translatable="false"></string>
 

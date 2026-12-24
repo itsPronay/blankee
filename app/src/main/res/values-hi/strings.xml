@@ -40,6 +40,18 @@
 
     <string name="sound_pink_noise">पिंक नॉइज़</string>
     <string name="sound_white_noise">व्हाइट नॉइज़</string>
+    <string name="sound_brown_noise">ब्राउन नॉइज़</string>
+    <string name="sound_green_noise">ग्रीन नॉइज़</string>
+
+    <string name="sound_forest">जंगल</string>
+    <string name="sound_airplane">हवाई जहाज़</string>
+    <string name="sound_fan">पंखा</string>
+    <string name="sound_laundry_room">लॉन्ड्री रूम</string>
+
+    <string name="sound_ambient_synth">एम्बिएंट सिंथ</string>
+    <string name="sound_gentle_guitar">मधुर गिटार</string>
+    <string name="sound_lofi_beats">लो-फ़ाई बीट्स</string>
+    <string name="sound_warm_piano">सुकून भरा पियानो</string>
 
     <string name="settings_title">सेटिंग्स</string>
     <string name="settings_section_app_preferences">ऐप्लिकेशन प्राथमिकताएं</string>
@@ -51,20 +63,53 @@
     <string name="theme_light">हल्का</string>
     <string name="theme_dark">गहरा</string>
     <string name="theme_auto">ऑटो</string>
+    <string name="theme_amoled">AMOLED गहरा</string>
+    <string name="settings_accent_color">एक्सेंट रंग</string>
+    <string name="accent_color_default">डिफ़ॉल्ट</string>
+    <string name="accent_color_red">लाल</string>
+    <string name="accent_color_pink">गुलाबी</string>
+    <string name="accent_color_orange">नारंगी</string>
+    <string name="accent_color_brown">भूरा</string>
+    <string name="accent_color_yellow">पीला</string>
+    <string name="accent_color_green">हरा</string>
+    <string name="accent_color_mint">मिंट</string>
+    <string name="accent_color_teal">टील</string>
+    <string name="accent_color_cyan">सियान</string>
+    <string name="accent_color_indigo">इंडिगो</string>
+    <string name="accent_color_purple">बैंगनी</string>
     <string name="settings_section_sound">ध्वनि</string>
     <string name="settings_equalizer">इक्वलाइज़र</string>
     <string name="settings_equalizer_hint">अपने हेडफ़ोन या स्पीकर के लिए बेस, मिड और ट्रेबल समायोजित करें।</string>
     <string name="equalizer_unavailable">इस डिवाइस पर इक्वलाइज़र उपलब्ध नहीं है।</string>
     <string name="equalizer_enable">इक्वलाइज़र चालू करें</string>
     <string name="equalizer_reset">रीसेट</string>
+    <string name="equalizer_hz_format">%1$s Hz</string>
+    <string name="equalizer_khz_format">%1$s kHz</string>
+    <string name="equalizer_db_format">%1$s dB</string>
     <string name="equalizer_save_preset">प्रीसेट सहेजें</string>
     <string name="equalizer_save_preset_dialog_title">इक्वलाइज़र प्रीसेट सहेजें</string>
     <string name="equalizer_preset_untitled">अनाम प्रीसेट</string>
     <string name="equalizer_preset_name_hint">खाली छोड़ने पर इसे \"अनाम प्रीसेट\" के रूप में सहेजा जाएगा। समान नाम वाला प्रीसेट बदल दिया जाएगा।</string>
     <string name="language_english">English</string>
+    <string name="language_chinese">中文 (简体)</string>
     <string name="language_bengali">বাংলা</string>
+    <string name="language_portuguese">Português</string>
+    <string name="language_tamil">தமிழ்</string>
+    <string name="language_urdu">اردو</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+    <string name="language_japanese">日本語</string>
+    <string name="language_russian">Русский</string>
+    <string name="language_german">Deutsch</string>
+    <string name="language_turkish">Türkçe</string>
+    <string name="language_vietnamese">Tiếng Việt</string>
+    <string name="language_thai">ไทย</string>
+    <string name="language_persian">فارسی</string>
+    <string name="language_punjabi">ਪੰਜਾਬੀ</string>
     <string name="language_hindi">हिंदी</string>
     <string name="language_spanish">Español</string>
+    <string name="language_korean">한국어</string>
+    <string name="language_arabic">العربية</string>
+    <string name="language_french">Français</string>
 
     <string name="add_custom_sound">कस्टम ध्वनि जोड़ें</string>
     <string name="custom_sounds_premium_message">कस्टम ध्वनियाँ प्रीमियम का हिस्सा हैं। उन्हें एकबारी खरीद से अनलॉक करें।</string>
@@ -78,7 +123,11 @@
     <string name="billing_launch_failed">क्रय स्क्रीन नहीं खोल सके।</string>
     <string name="billing_restored">खरीद पुनः स्थापित की गई।</string>
     <string name="billing_restore_none">इस खाते के लिए कोई सक्रिय खरीद नहीं मिली।</string>
-    <string name="custom_sound_default_name">Custom %1$d</string>
+    <string name="custom_sound_default_name">कस्टम %1$d</string>
+    <string name="custom_sound_fallback_name">कस्टम</string>
+    <string name="custom_sound_name_dialog_title">अपनी ध्वनि को नाम दें</string>
+    <string name="custom_sound_name_hint">वैकल्पिक। \"कस्टम\" के रूप में सहेजने के लिए खाली छोड़ें।</string>
+    <string name="custom_sound_dialog_add">जोड़ें</string>
     <string name="sound_added">ध्वनि जोड़ी गई: %1$s</string>
     <string name="could_not_add_sound">ध्वनि नहीं जोड़ी जा सकी</string>
     <string name="sounds_reset">सभी ध्वनियाँ रीसेट हो गईं</string>
@@ -121,11 +170,19 @@
     <string name="preset_name_label">प्रीसेट नाम</string>
     <string name="preset_name_hint">यदि खाली छोड़ा जाता है, तो \"अनाम मिश्रण\" के रूप में सहेजा जाएगा</string>
     <string name="preset_dialog_save">सहेजें</string>
+    <string name="preset_rename_title">प्रीसेट का नाम बदलें</string>
+    <string name="preset_rename_confirm">नाम बदलें</string>
     <string name="dialog_cancel">रद्द करें</string>
     <string name="timer_dialog_title">स्लीप टाइमर</string>
     <string name="timer_dialog_subtitle">चुनें कि आवाज़ें कितनी देर तक चलें</string>
     <string name="timer_custom">कस्टम</string>
+    <string name="timer_custom_hint">अपना समय सेट करें</string>
     <string name="timer_minutes_format">%1$d मिनट</string>
+    <string name="timer_minutes_unit">मिनट</string>
+    <string name="timer_custom_minutes_format">%1$s मिनट</string>
+    <string name="timer_custom_hours_format">%1$s घंटे</string>
+    <string name="timer_unit_minutes">मिनट</string>
+    <string name="timer_unit_hours">घंटे</string>
     <string name="timer_start">टाइमर शुरू करें</string>
     <string name="timer_set">टाइमर %1$d मिनट के लिए सेट किया गया</string>
     <string name="timer_invalid_input">टाइमर के लिए वैध अवधि दर्ज करें</string>
@@ -171,8 +228,15 @@
     <string name="onboarding_next">अगला</string>
     <string name="onboarding_start">शुरू करें</string>
     <string name="settings_section_others">अन्य</string>
+    <string name="share_app_title">Blankee साझा करें</string>
+    <string name="share_app_hint">हमारे ऐप को दोस्तों और परिवार के साथ साझा करें।</string>
+    <string name="share_app_chooser_title">Blankee इसके ज़रिए साझा करें</string>
+    <string name="share_app_message">सुकून देने वाली ध्वनियों, एकाग्रता और नींद के लिए Blankee आज़माएँ। यहाँ से डाउनलोड करें: %1$s</string>
+    <string name="no_share_app_installed">यह संदेश साझा करने वाला कोई ऐप नहीं है। कृपया कोई मैसेजिंग या सोशल ऐप इंस्टॉल करें।</string>
     <string name="settings_report_bug_feature">बग रिपोर्ट करें या फीचर का अनुरोध करें</string>
     <string name="settings_report_bug_feature_hint">समस्या बनाने के लिए GitHub रिपॉजिटरी खोलें।</string>
+    <string name="settings_license">लाइसेंस</string>
+    <string name="settings_license_hint">GNU General Public License v3.0</string>
 
     <string name="empty_string" translatable="false"></string>
 

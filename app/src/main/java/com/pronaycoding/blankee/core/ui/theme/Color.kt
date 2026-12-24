@@ -1,6 +1,8 @@
 package com.pronaycoding.blankee.core.ui.theme
 
+import androidx.annotation.StringRes
 import androidx.compose.ui.graphics.Color
+import com.pronaycoding.blankee.R
 
 /**
  * Material Design 3 Color Palette for the Blankee application.
@@ -49,23 +51,23 @@ data class AccentColor(
     val id: String,
     val light: Color,
     val dark: Color,
-    val label: String,
+    @StringRes val labelResId: Int,
 ) {
     fun color(darkTheme: Boolean): Color = if (darkTheme) dark else light
 }
 
 val AccentColors =
     listOf(
-        AccentColor("default", Primary, Primary, "Default"),
-        AccentColor("red", Color(0xFFFF3B30), Color(0xFFFF453A), "Red"),
-        AccentColor("pink", Color(0xFFFF2D55), Color(0xFFFF375F), "Pink"),
-        AccentColor("orange", Color(0xFFFF9500), Color(0xFFFF9F0A), "Orange"),
-        AccentColor("brown", Color(0xFFA2845E), Color(0xFFAC8E68), "Brown"),
-        AccentColor("yellow", Color(0xFFFFCC00), Color(0xFFFFD60A), "Yellow"),
-        AccentColor("green", Color(0xFF34C759), Color(0xFF30D158), "Green"),
-        AccentColor("mint", Color(0xFF00C7BE), Color(0xFF63E6E2), "Mint"),
-        AccentColor("teal", Color(0xFF30B0C7), Color(0xFF40C8E0), "Teal"),
-        AccentColor("cyan", Color(0xFF32ADE6), Color(0xFF64D2FF), "Cyan"),
-        AccentColor("indigo", Color(0xFF5856D6), Color(0xFF5E5CE6), "Indigo"),
-        AccentColor("purple", Color(0xFFAF52DE), Color(0xFFBF5AF2), "Purple"),
+        AccentColor("default", Primary, Primary, R.string.accent_color_default),
+        AccentColor("red", Color(0xFFFF3B30), Color(0xFFFF453A), R.string.accent_color_red),
+        AccentColor("pink", Color(0xFFFF2D55), Color(0xFFFF375F), R.string.accent_color_pink),
+        AccentColor("orange", Color(0xFFFF9500), Color(0xFFFF9F0A), R.string.accent_color_orange),
+        AccentColor("brown", Color(0xFFA2845E), Color(0xFFAC8E68), R.string.accent_color_brown),
+        AccentColor("yellow", Color(0xFFFFCC00), Color(0xFFFFD60A), R.string.accent_color_yellow),
+        AccentColor("green", Color(0xFF34C759), Color(0xFF30D158), R.string.accent_color_green),
+        AccentColor("mint", Color(0xFF00C7BE), Color(0xFF63E6E2), R.string.accent_color_mint),
+        AccentColor("teal", Color(0xFF30B0C7), Color(0xFF40C8E0), R.string.accent_color_teal),
+        AccentColor("cyan", Color(0xFF32ADE6), Color(0xFF64D2FF), R.string.accent_color_cyan),
+        AccentColor("indigo", Color(0xFF5856D6), Color(0xFF5E5CE6), R.string.accent_color_indigo),
+        AccentColor("purple", Color(0xFFAF52DE), Color(0xFFBF5AF2), R.string.accent_color_purple),
     )

@@ -40,6 +40,18 @@
 
     <string name="sound_pink_noise">இளஞ்சிவப்பு சத்தம்</string>
     <string name="sound_white_noise">வெள்ளை சத்தம்</string>
+    <string name="sound_brown_noise">பழுப்பு சத்தம்</string>
+    <string name="sound_green_noise">பச்சை சத்தம்</string>
+
+    <string name="sound_forest">காடு</string>
+    <string name="sound_airplane">விமானம்</string>
+    <string name="sound_fan">மின்விசிறி</string>
+    <string name="sound_laundry_room">சலவை அறை</string>
+
+    <string name="sound_ambient_synth">ஆம்பியன்ட் சின்த்</string>
+    <string name="sound_gentle_guitar">மென்மையான கிட்டார்</string>
+    <string name="sound_lofi_beats">லோ-ஃபை பீட்ஸ்</string>
+    <string name="sound_warm_piano">இதமான பியானோ</string>
 
     <string name="settings_title">அமைப்புகள்</string>
     <string name="settings_section_app_preferences">பயன்பாட்டு முன்னுரிமைகள்</string>
@@ -51,12 +63,29 @@
     <string name="theme_light">ஒளி</string>
     <string name="theme_dark">இருண்ட</string>
     <string name="theme_auto">தானியங்கி</string>
+    <string name="theme_amoled">AMOLED இருண்ட</string>
+    <string name="settings_accent_color">முக்கிய நிறம்</string>
+    <string name="accent_color_default">இயல்புநிலை</string>
+    <string name="accent_color_red">சிவப்பு</string>
+    <string name="accent_color_pink">இளஞ்சிவப்பு</string>
+    <string name="accent_color_orange">ஆரஞ்சு</string>
+    <string name="accent_color_brown">பழுப்பு</string>
+    <string name="accent_color_yellow">மஞ்சள்</string>
+    <string name="accent_color_green">பச்சை</string>
+    <string name="accent_color_mint">புதினா</string>
+    <string name="accent_color_teal">நீலப்பச்சை</string>
+    <string name="accent_color_cyan">சியான்</string>
+    <string name="accent_color_indigo">இண்டிகோ</string>
+    <string name="accent_color_purple">ஊதா</string>
     <string name="settings_section_sound">ஒலி</string>
     <string name="settings_equalizer">ஈக்வலைசர்</string>
     <string name="settings_equalizer_hint">உங்கள் ஹெட்ஃபோன் அல்லது ஸ்பீக்கருக்கு ஏற்ப பேஸ், மிட் மற்றும் ட்ரெபிளை சரிசெய்யவும்.</string>
     <string name="equalizer_unavailable">இந்தச் சாதனத்தில் ஈக்வலைசர் கிடைக்கவில்லை.</string>
     <string name="equalizer_enable">ஈக்வலைசரை இயக்கு</string>
     <string name="equalizer_reset">மீட்டமை</string>
+    <string name="equalizer_hz_format">%1$s Hz</string>
+    <string name="equalizer_khz_format">%1$s kHz</string>
+    <string name="equalizer_db_format">%1$s dB</string>
     <string name="equalizer_save_preset">முன்பே அமைப்பைச் சேமி</string>
     <string name="equalizer_save_preset_dialog_title">ஈக்வலைசர் முன்பே அமைப்பைச் சேமி</string>
     <string name="equalizer_preset_untitled">பெயரிடப்படாத முன்பே அமைப்பு</string>
@@ -71,6 +100,16 @@
     <string name="language_bengali">বাংলা</string>
     <string name="language_portuguese">Português</string>
     <string name="language_tamil">தமிழ்</string>
+    <string name="language_urdu">اردو</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+    <string name="language_japanese">日本語</string>
+    <string name="language_russian">Русский</string>
+    <string name="language_german">Deutsch</string>
+    <string name="language_turkish">Türkçe</string>
+    <string name="language_vietnamese">Tiếng Việt</string>
+    <string name="language_thai">ไทย</string>
+    <string name="language_persian">فارسی</string>
+    <string name="language_punjabi">ਪੰਜਾਬੀ</string>
 
     <string name="add_custom_sound">விருப்ப ஒலியைச் சேர்க்கவும்</string>
     <string name="custom_sounds_premium_message">விருப்ப ஒலிகள் பிரிமியমின் பகுதி. ஒரு முறை ক্রয் மூலம் அவ்வொ்ற்றுக்கவும்।</string>
@@ -85,6 +124,10 @@
     <string name="billing_restored">ক्रয়গुलि पुनरुद्धार किए गए।</string>
     <string name="billing_restore_none">इस खाते के लिए कोई सक्रिय ख़रीदारी नहीं मिली।</string>
     <string name="custom_sound_default_name">விருப்ப %1$d</string>
+    <string name="custom_sound_fallback_name">விருப்ப</string>
+    <string name="custom_sound_name_dialog_title">உங்கள் ஒலிக்குப் பெயரிடவும்</string>
+    <string name="custom_sound_name_hint">விருப்பத்திற்குரியது. \"விருப்ப\" எனச் சேமிக்க வெறுமையாக விடவும்.</string>
+    <string name="custom_sound_dialog_add">சேர்க்கவும்</string>
     <string name="sound_added">ஒலி சேர்க்கப்பட்டது: %1$s</string>
     <string name="could_not_add_sound">ஒலியைச் சேர்க்க முடியவில்லை</string>
     <string name="sounds_reset">அனைத்து ஒலிகளும் மீட்டமைக்கப்பட்டுள்ளன</string>
@@ -127,11 +170,19 @@
     <string name="preset_name_label">முன்பு அமைப்பின் பெயர்</string>
     <string name="preset_name_hint">வெறுமையாக விட்டாலால் பெயரிடப்பாத கலவை என சேமிக்கப்படும்</string>
     <string name="preset_dialog_save">சேமி</string>
+    <string name="preset_rename_title">முன்பு அமைப்பின் பெயர் மாற்றவும்</string>
+    <string name="preset_rename_confirm">பெயர் மாற்றவும்</string>
     <string name="dialog_cancel">ரத்து செய்</string>
     <string name="timer_dialog_title">தூக்க டைமர்</string>
     <string name="timer_dialog_subtitle">ஒலிகள் எவ்வளவு நேரம் இயங்க வேண்டும் என்பதைத் தேர்ந்தெடுக்கவும்</string>
     <string name="timer_custom">விருப்ப</string>
+    <string name="timer_custom_hint">உங்கள் சொந்த நேரத்தை அமைக்கவும்</string>
     <string name="timer_minutes_format">%1$d நிமிடம்</string>
+    <string name="timer_minutes_unit">நிமிடம்</string>
+    <string name="timer_custom_minutes_format">%1$s நிமிடம்</string>
+    <string name="timer_custom_hours_format">%1$s மணிநேரம்</string>
+    <string name="timer_unit_minutes">நிமிடங்கள்</string>
+    <string name="timer_unit_hours">மணிநேரம்</string>
     <string name="timer_start">டைமரைத் தொடங்கு</string>
     <string name="timer_set">டைமர் %1$d நிமிடங்களுக்கு அமைக்கப்பட்டுள்ளது</string>
     <string name="timer_invalid_input">சரியான டைமர் கால அளவை உள்ளிடவும்</string>
@@ -177,8 +228,15 @@
     <string name="onboarding_next">తరువాత</string>
     <string name="onboarding_start">ప్రారంభించ</string>
     <string name="settings_section_others">ఇతరుడు</string>
+    <string name="share_app_title">Blankee-ஐப் பகிரவும்</string>
+    <string name="share_app_hint">எங்கள் பயன்பாட்டை நண்பர்கள் மற்றும் குடும்பத்தினருடன் பகிரவும்.</string>
+    <string name="share_app_chooser_title">Blankee-ஐ இதன் மூலம் பகிரவும்</string>
+    <string name="share_app_message">நிதானமான ஒலிகள், கவனம் மற்றும் தூக்கத்திற்கு Blankee-ஐ முயற்சிக்கவும். இங்கே பதிவிறக்கவும்: %1$s</string>
+    <string name="no_share_app_installed">இந்தச் செய்தியைப் பகிரக்கூடிய பயன்பாடு இல்லை. செய்தியிடல் அல்லது சமூக ஊடகப் பயன்பாட்டை நிறுவவும்.</string>
     <string name="settings_report_bug_feature">బాగెట్ నివేదించుకోండి లేదా లక్షణం కోసం అభ్యర్థించుకోండి</string>
     <string name="settings_report_bug_feature_hint">సమస్య సృష్టించుకోవటానికి GitHub రిపోజిటరీ తెరుచుకోండి</string>
+    <string name="settings_license">உரிமம்</string>
+    <string name="settings_license_hint">GNU General Public License v3.0</string>
 
     <string name="empty_string" translatable="false"></string>
 

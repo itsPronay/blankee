@@ -40,6 +40,18 @@
 
     <string name="sound_pink_noise">Nhiễu hồng</string>
     <string name="sound_white_noise">Nhiễu trắng</string>
+    <string name="sound_brown_noise">Nhiễu nâu</string>
+    <string name="sound_green_noise">Nhiễu xanh lá</string>
+
+    <string name="sound_forest">Rừng</string>
+    <string name="sound_airplane">Máy bay</string>
+    <string name="sound_fan">Quạt</string>
+    <string name="sound_laundry_room">Phòng giặt</string>
+
+    <string name="sound_ambient_synth">Synth ambient</string>
+    <string name="sound_gentle_guitar">Guitar nhẹ nhàng</string>
+    <string name="sound_lofi_beats">Nhịp lo-fi</string>
+    <string name="sound_warm_piano">Piano ấm áp</string>
 
     <string name="settings_title">Cài đặt</string>
     <string name="settings_section_app_preferences">Tùy chọn ứng dụng</string>
@@ -51,12 +63,29 @@
     <string name="theme_light">Sáng</string>
     <string name="theme_dark">Tối</string>
     <string name="theme_auto">Tự động</string>
+    <string name="theme_amoled">Tối AMOLED</string>
+    <string name="settings_accent_color">Màu nhấn</string>
+    <string name="accent_color_default">Mặc định</string>
+    <string name="accent_color_red">Đỏ</string>
+    <string name="accent_color_pink">Hồng</string>
+    <string name="accent_color_orange">Cam</string>
+    <string name="accent_color_brown">Nâu</string>
+    <string name="accent_color_yellow">Vàng</string>
+    <string name="accent_color_green">Xanh lá</string>
+    <string name="accent_color_mint">Xanh bạc hà</string>
+    <string name="accent_color_teal">Xanh mòng két</string>
+    <string name="accent_color_cyan">Xanh lơ</string>
+    <string name="accent_color_indigo">Chàm</string>
+    <string name="accent_color_purple">Tím</string>
     <string name="settings_section_sound">Âm thanh</string>
     <string name="settings_equalizer">Bộ chỉnh âm</string>
     <string name="settings_equalizer_hint">Điều chỉnh âm trầm, âm trung và âm cao cho tai nghe hoặc loa của bạn.</string>
     <string name="equalizer_unavailable">Bộ chỉnh âm không khả dụng trên thiết bị này.</string>
     <string name="equalizer_enable">Bật bộ chỉnh âm</string>
     <string name="equalizer_reset">Đặt lại</string>
+    <string name="equalizer_hz_format">%1$s Hz</string>
+    <string name="equalizer_khz_format">%1$s kHz</string>
+    <string name="equalizer_db_format">%1$s dB</string>
     <string name="equalizer_save_preset">Lưu cài đặt sẵn</string>
     <string name="equalizer_save_preset_dialog_title">Lưu cài đặt sẵn bộ chỉnh âm</string>
     <string name="equalizer_preset_untitled">Cài đặt sẵn chưa đặt tên</string>
@@ -95,6 +124,10 @@
     <string name="billing_restored">Đã khôi phục mua hàng.</string>
     <string name="billing_restore_none">Không có mua hàng đang hoạt động cho tài khoản này.</string>
     <string name="custom_sound_default_name">Tùy chỉnh %1$d</string>
+    <string name="custom_sound_fallback_name">Tùy chỉnh</string>
+    <string name="custom_sound_name_dialog_title">Đặt tên cho âm thanh</string>
+    <string name="custom_sound_name_hint">Không bắt buộc. Để trống để lưu là \"Tùy chỉnh\".</string>
+    <string name="custom_sound_dialog_add">Thêm</string>
     <string name="sound_added">Đã thêm âm thanh: %1$s</string>
     <string name="could_not_add_sound">Không thể thêm âm thanh</string>
     <string name="sounds_reset">Đã đặt lại tất cả âm thanh</string>
@@ -137,11 +170,19 @@
     <string name="preset_name_label">Tên cài đặt sẵn</string>
     <string name="preset_name_hint">Nếu để trống, sẽ lưu là "Bản phối chưa đặt tên"</string>
     <string name="preset_dialog_save">Lưu</string>
+    <string name="preset_rename_title">Đổi tên cài đặt sẵn</string>
+    <string name="preset_rename_confirm">Đổi tên</string>
     <string name="dialog_cancel">Hủy</string>
     <string name="timer_dialog_title">Hẹn giờ ngủ</string>
     <string name="timer_dialog_subtitle">Chọn thời gian phát âm thanh</string>
     <string name="timer_custom">Tùy chỉnh</string>
+    <string name="timer_custom_hint">Tự đặt thời gian</string>
     <string name="timer_minutes_format">%1$d phút</string>
+    <string name="timer_minutes_unit">phút</string>
+    <string name="timer_custom_minutes_format">%1$s phút</string>
+    <string name="timer_custom_hours_format">%1$s giờ</string>
+    <string name="timer_unit_minutes">Phút</string>
+    <string name="timer_unit_hours">Giờ</string>
     <string name="timer_start">Bắt đầu hẹn giờ</string>
     <string name="timer_set">Đã đặt hẹn giờ %1$d phút</string>
     <string name="timer_invalid_input">Nhập thời lượng hợp lệ</string>
@@ -187,8 +228,15 @@
     <string name="onboarding_next">Tiếp theo</string>
     <string name="onboarding_start">Bắt đầu</string>
     <string name="settings_section_others">Khác</string>
+    <string name="share_app_title">Chia sẻ Blankee</string>
+    <string name="share_app_hint">Chia sẻ ứng dụng của chúng tôi với bạn bè và gia đình.</string>
+    <string name="share_app_chooser_title">Chia sẻ Blankee qua</string>
+    <string name="share_app_message">Hãy thử Blankee để nghe âm thanh thư giãn, tập trung và ngủ ngon. Tải xuống tại đây: %1$s</string>
+    <string name="no_share_app_installed">Không có ứng dụng nào có thể chia sẻ tin nhắn này. Vui lòng cài đặt ứng dụng nhắn tin hoặc mạng xã hội.</string>
     <string name="settings_report_bug_feature">Báo lỗi hoặc yêu cầu tính năng</string>
     <string name="settings_report_bug_feature_hint">Mở kho GitHub để tạo issue.</string>
+    <string name="settings_license">Giấy phép</string>
+    <string name="settings_license_hint">GNU General Public License v3.0</string>
 
     <string name="empty_string" translatable="false"></string>
 
