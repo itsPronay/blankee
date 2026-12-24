@@ -171,6 +171,11 @@
     <string name="onboarding_next">Siguiente</string>
     <string name="onboarding_start">Comienza</string>
     <string name="settings_section_others">Otros</string>
+    <string name="share_app_title">Compartir Blankee</string>
+    <string name="share_app_hint">Comparte nuestra app con amigos y familiares.</string>
+    <string name="share_app_chooser_title">Compartir Blankee con</string>
+    <string name="share_app_message">Prueba Blankee: sonidos relajantes para concentrarte y dormir. Descárgala aquí: %1$s</string>
+    <string name="no_share_app_installed">Ninguna aplicación puede compartir este mensaje. Instala una aplicación de mensajería o de redes sociales.</string>
     <string name="settings_report_bug_feature">Reportar un error o solicitar una función</string>
     <string name="settings_report_bug_feature_hint">Abre el repositorio de GitHub para crear un problema.</string>
 
