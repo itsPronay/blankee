@@ -2,15 +2,14 @@
 
 # Blankee
 
-**Listen to different sounds**
+**Ambient sounds for focus, rest, and sleep**
 
 <br>
 
-[![License](https://img.shields.io/github/license/itsPronay/napify.svg)](https://github.com/itsPronay/napify/blob/main/LICENSE)
+[![License](https://img.shields.io/github/license/itsPronay/blankee.svg)](https://github.com/itsPronay/blankee/blob/master/LICENSE)
 [![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)](https://www.android.com)
 [![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org)
 
-<a href="https://play.google.com/store/apps/details?id=com.pronaycoding.blankee"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png" height="80"/></a>
 <a href="https://f-droid.org/packages/com.pronaycoding.blankee"><img alt="Get it on F-Droid" src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png" height="80"/></a>
 
 | Mobile (left) / Tablet (right) |
@@ -23,66 +22,60 @@ Improve focus and increase your productivity by listening to different sounds. B
 
 ## Features
 
-- **Multiple Ambient Sounds** – Rain, waves, fireplace, forest, wind, and more
-- **Sleep Timer** – Set a timer, and the playing sounds will stop automatically
-- **Custom Sounds** – Upload your own audio files
-- **Save Presets** – Create and save your favorite combinations for quick access
-- **Dark & Light Mode** – Full theme support for comfortable use
-- **Multilingual** – 20 supported languages
-- **Individual Volume Controls** – Mix and match sounds to your preference
-- **Responsive Design** – Works beautifully on phones, tablets, and foldable devices
+- **Built-in sounds** – Rain, waves, wind, forest, fireplace, and more
+- **Mix your own** – Play several sounds together, each with its own volume
+- **Presets** – Save your favorite mixes and bring them back anytime
+- **Custom sounds** – Add audio files of your own
+- **Sleep timer** – Playback stops by itself when the time is up
+- **Light and dark themes** – Comfortable to use day or night
+- **Works on any screen** – Layouts for phones, tablets, and foldables
+- **20 languages** – Use the app in the language you prefer
 
-## Installation
+## Download
+
+### F-Droid (recommended)
+
+<a href="https://f-droid.org/packages/com.pronaycoding.blankee"><img alt="Get it on F-Droid" src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png" height="80"/></a>
+
+F-Droid is the best place to get Blankee. You can also grab an APK from [GitHub Releases](https://github.com/itsPronay/blankee/releases) or build the app from source.
+
+### Google Play (alternative)
+
+<a href="https://play.google.com/store/apps/details?id=com.pronaycoding.blankee"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png" height="60"/></a>
+
 > [!NOTE]
-> Consider downloading the app from GitHub Releases or F-Droid, or building it from source. The Google Play version may include Firebase Analytics, Crashlytics, ads etc and other Google-related services.
+> The Google Play version may have extra features, and some of them may be paid. It may also include Google services such as Firebase Analytics and Crashlytics. If you would rather avoid these, use the F-Droid version.
 
-### Download from the Following Platforms
+## Build from source
 
-| Google Play Store | F-Droid | GitHub Releases |
-|:---:|:---:|:---:|
-| <a href="https://play.google.com/store/apps/details?id=com.pronaycoding.blankee"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png" width="180"/></a> | <a href="https://f-droid.org/packages/com.pronaycoding.blankee"><img alt="Get it on F-Droid" src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png" width="180"/></a> | <a href="https://github.com/itsPronay/napify/releases"><img alt="Get it on GitHub" src="https://img.shields.io/badge/GitHub-Download%20Release-181717?logo=github&style=for-the-badge" height="55"/></a> |
-
-
-### Build from Source
-
-#### Requirements
-
-- Android API Level 24+ (Android 7.0)
-- Kotlin 1.9+
-- Jetpack Compose
-- Gradle 8.0+
-
-#### Build Instructions
+You need JDK 17 and the Android SDK (API 36). The app runs on Android 7.0 (API 24) and newer.
 
 ```bash
-# Clone the repository
 git clone https://github.com/itsPronay/blankee.git
-cd napify
-
-# Build the app
-./gradlew build
+cd blankee
+./gradlew assembleDebug
 ```
+
+The APK ends up in `app/build/outputs/apk/debug/`. You can also open the project in Android Studio and run it from there.
 
 ## Translations
 
-Blankee is translated into 20 languages. If your language is not added, please feel free to open an issue or contribute.
+Blankee is available in 20 languages. If yours is missing, open an issue or send a pull request.
 
 ## Contributing
 
-We welcome open-source contributions! You can:
+Contributions are welcome. You can:
 
 - 🐛 Report bugs
 - 💡 Suggest features
-- 🔧 Submit pull requests
-- 🌍 Help with translations
-- ⭐ Star this repository
+- 🔧 Open pull requests
+- 🌍 Improve or add translations
+- ⭐ Star the repository
 
 ## Credits
 
-Sounds are sourced from others. For detailed information about sounds licensing, [see this file](SOUNDS_LICENSING.md).
+Blankee is inspired by [Blanket](https://github.com/rafaelmardojai/blanket) by Rafael Mardojai. The sounds come from other creators, and their sources and licenses are listed in [SOUNDS_LICENSING.md](SOUNDS_LICENSING.md).
 
 <p align="center">
-  Inspired by Rafael Mardojai's <a href="https://github.com/rafaelmardojai/blanket">Blanket</a>
-  <br>
   Made with ❤️ by Pronay & Contributors
 </p>
