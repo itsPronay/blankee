@@ -40,6 +40,18 @@
 
     <string name="sound_pink_noise">نویز صورتی</string>
     <string name="sound_white_noise">نویز سفید</string>
+    <string name="sound_brown_noise">نویز قهوه‌ای</string>
+    <string name="sound_green_noise">نویز سبز</string>
+
+    <string name="sound_forest">جنگل</string>
+    <string name="sound_airplane">هواپیما</string>
+    <string name="sound_fan">پنکه</string>
+    <string name="sound_laundry_room">اتاق لباس‌شویی</string>
+
+    <string name="sound_ambient_synth">سینث امبینت</string>
+    <string name="sound_gentle_guitar">گیتار ملایم</string>
+    <string name="sound_lofi_beats">بیت‌های لو-فای</string>
+    <string name="sound_warm_piano">پیانوی گرم</string>
 
     <string name="settings_title">تنظیمات</string>
     <string name="settings_section_app_preferences">تنظیمات برنامه</string>
@@ -51,6 +63,8 @@
     <string name="theme_light">روشن</string>
     <string name="theme_dark">تاریک</string>
     <string name="theme_auto">خودکار</string>
+    <string name="theme_amoled">تاریک AMOLED</string>
+    <string name="settings_accent_color">رنگ تأکیدی</string>
     <string name="settings_section_sound">صدا</string>
     <string name="settings_equalizer">اکولایزر</string>
     <string name="settings_equalizer_hint">صدای بم، میانی و زیر را برای هدفون یا بلندگوی خود تنظیم کنید.</string>
@@ -95,6 +109,10 @@
     <string name="billing_restored">خریدها بازیابی شد.</string>
     <string name="billing_restore_none">خرید فعالی برای این حساب یافت نشد.</string>
     <string name="custom_sound_default_name">سفارشی %1$d</string>
+    <string name="custom_sound_fallback_name">سفارشی</string>
+    <string name="custom_sound_name_dialog_title">برای صدای خود نام بگذارید</string>
+    <string name="custom_sound_name_hint">اختیاری. برای ذخیره با نام \"سفارشی\" خالی بگذارید.</string>
+    <string name="custom_sound_dialog_add">افزودن</string>
     <string name="sound_added">صدا اضافه شد: %1$s</string>
     <string name="could_not_add_sound">افزودن صدا ممکن نشد</string>
     <string name="sounds_reset">همه صداها بازنشانی شدند</string>
@@ -137,11 +155,19 @@
     <string name="preset_name_label">نام پیش‌تنظیم</string>
     <string name="preset_name_hint">اگر خالی باشد، به عنوان "میکس بدون عنوان" ذخیره می‌شود</string>
     <string name="preset_dialog_save">ذخیره</string>
+    <string name="preset_rename_title">تغییر نام پیش‌تنظیم</string>
+    <string name="preset_rename_confirm">تغییر نام</string>
     <string name="dialog_cancel">لغو</string>
     <string name="timer_dialog_title">تایمر خواب</string>
     <string name="timer_dialog_subtitle">مدت پخش صداها را انتخاب کنید</string>
     <string name="timer_custom">سفارشی</string>
+    <string name="timer_custom_hint">زمان دلخواه خود را تنظیم کنید</string>
     <string name="timer_minutes_format">%1$d دقیقه</string>
+    <string name="timer_minutes_unit">دقیقه</string>
+    <string name="timer_custom_minutes_format">%1$s دقیقه</string>
+    <string name="timer_custom_hours_format">%1$s ساعت</string>
+    <string name="timer_unit_minutes">دقیقه</string>
+    <string name="timer_unit_hours">ساعت</string>
     <string name="timer_start">شروع تایمر</string>
     <string name="timer_set">تایمر برای %1$d دقیقه تنظیم شد</string>
     <string name="timer_invalid_input">مدت‌زمان معتبر وارد کنید</string>
@@ -187,8 +213,15 @@
     <string name="onboarding_next">بعدی</string>
     <string name="onboarding_start">شروع</string>
     <string name="settings_section_others">سایر</string>
+    <string name="share_app_title">اشتراک‌گذاری Blankee</string>
+    <string name="share_app_hint">برنامه ما را با دوستان و خانواده به اشتراک بگذارید.</string>
+    <string name="share_app_chooser_title">اشتراک‌گذاری Blankee با</string>
+    <string name="share_app_message">Blankee را برای صداهای آرامش‌بخش، تمرکز و خواب امتحان کنید. از اینجا دانلود کنید: %1$s</string>
+    <string name="no_share_app_installed">هیچ برنامه‌ای برای اشتراک‌گذاری این پیام وجود ندارد. لطفاً یک برنامه پیام‌رسان یا شبکه اجتماعی نصب کنید.</string>
     <string name="settings_report_bug_feature">گزارش باگ یا درخواست ویژگی</string>
     <string name="settings_report_bug_feature_hint">برای ایجاد issue مخزن GitHub را باز کنید.</string>
+    <string name="settings_license">مجوز</string>
+    <string name="settings_license_hint">GNU General Public License v3.0</string>
 
     <string name="empty_string" translatable="false"></string>
 

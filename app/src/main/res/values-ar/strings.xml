@@ -40,6 +40,18 @@
 
     <string name="sound_pink_noise">ضوضاء وردية</string>
     <string name="sound_white_noise">ضوضاء بيضاء</string>
+    <string name="sound_brown_noise">ضوضاء بنية</string>
+    <string name="sound_green_noise">ضوضاء خضراء</string>
+
+    <string name="sound_forest">الغابة</string>
+    <string name="sound_airplane">الطائرة</string>
+    <string name="sound_fan">المروحة</string>
+    <string name="sound_laundry_room">غرفة الغسيل</string>
+
+    <string name="sound_ambient_synth">سينث هادئ</string>
+    <string name="sound_gentle_guitar">غيتار هادئ</string>
+    <string name="sound_lofi_beats">إيقاعات لو-فاي</string>
+    <string name="sound_warm_piano">بيانو دافئ</string>
 
     <string name="settings_title">الإعدادات</string>
     <string name="settings_section_app_preferences">تفضيلات التطبيق</string>
@@ -51,6 +63,8 @@
     <string name="theme_light">فاتح</string>
     <string name="theme_dark">داكن</string>
     <string name="theme_auto">تلقائي</string>
+    <string name="theme_amoled">داكن AMOLED</string>
+    <string name="settings_accent_color">لون التمييز</string>
     <string name="settings_section_sound">الصوت</string>
     <string name="settings_equalizer">المعادل الصوتي</string>
     <string name="settings_equalizer_hint">اضبط الجهير والترددات المتوسطة والحادة لسماعاتك أو مكبر الصوت.</string>
@@ -71,6 +85,16 @@
     <string name="language_bengali">বাংলা</string>
     <string name="language_portuguese">Português</string>
     <string name="language_tamil">தமிழ்</string>
+    <string name="language_urdu">اردو</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+    <string name="language_japanese">日本語</string>
+    <string name="language_russian">Русский</string>
+    <string name="language_german">Deutsch</string>
+    <string name="language_turkish">Türkçe</string>
+    <string name="language_vietnamese">Tiếng Việt</string>
+    <string name="language_thai">ไทย</string>
+    <string name="language_persian">فارسی</string>
+    <string name="language_punjabi">ਪੰਜਾਬੀ</string>
 
     <string name="add_custom_sound">إضافة صوت مخصص</string>
     <string name="custom_sounds_premium_message">الأصوات المخصصة جزء من Premium. قم بفتح القفل بشراء لمرة واحدة.</string>
@@ -85,6 +109,10 @@
     <string name="billing_restored">تم استعادة المشتريات.</string>
     <string name="billing_restore_none">لم يتم العثور على عمليات شراء نشطة لهذا الحساب.</string>
     <string name="custom_sound_default_name">مخصص %1$d</string>
+    <string name="custom_sound_fallback_name">مخصص</string>
+    <string name="custom_sound_name_dialog_title">سمِّ الصوت</string>
+    <string name="custom_sound_name_hint">اختياري. اتركه فارغاً للحفظ باسم \"مخصص\".</string>
+    <string name="custom_sound_dialog_add">إضافة</string>
     <string name="sound_added">تمت إضافة الصوت: %1$s</string>
     <string name="could_not_add_sound">لم تتمكن من إضافة الصوت</string>
     <string name="sounds_reset">تم إعادة تعيين جميع الأصوات</string>
@@ -127,11 +155,19 @@
     <string name="preset_name_label">اسم الإعدادات المسبقة</string>
     <string name="preset_name_hint">إذا تُرك فارغاً، سيتم حفظه باسم \"مزيج بدون عنوان\"</string>
     <string name="preset_dialog_save">حفظ</string>
+    <string name="preset_rename_title">إعادة تسمية الإعدادات المسبقة</string>
+    <string name="preset_rename_confirm">إعادة تسمية</string>
     <string name="dialog_cancel">إلغاء</string>
     <string name="timer_dialog_title">مؤقت النوم</string>
     <string name="timer_dialog_subtitle">اختر مدة تشغيل الأصوات</string>
     <string name="timer_custom">مخصص</string>
+    <string name="timer_custom_hint">حدد الوقت الذي يناسبك</string>
     <string name="timer_minutes_format">%1$d دقيقة</string>
+    <string name="timer_minutes_unit">دقيقة</string>
+    <string name="timer_custom_minutes_format">%1$s دقيقة</string>
+    <string name="timer_custom_hours_format">%1$s ساعة</string>
+    <string name="timer_unit_minutes">دقائق</string>
+    <string name="timer_unit_hours">ساعات</string>
     <string name="timer_start">ابدأ المؤقت</string>
     <string name="timer_set">تم ضبط المؤقت لمدة %1$d دقيقة</string>
     <string name="timer_invalid_input">أدخل مدة مؤقت صحيحة</string>
@@ -177,8 +213,15 @@
     <string name="onboarding_next">التالي</string>
     <string name="onboarding_start">ابدأ</string>
     <string name="settings_section_others">آخرى</string>
+    <string name="share_app_title">مشاركة Blankee</string>
+    <string name="share_app_hint">شارك تطبيقنا مع الأصدقاء والعائلة.</string>
+    <string name="share_app_chooser_title">مشاركة Blankee عبر</string>
+    <string name="share_app_message">جرّب Blankee للاستمتاع بأصوات مريحة تساعد على التركيز والنوم. نزّله من هنا: %1$s</string>
+    <string name="no_share_app_installed">لا يوجد تطبيق يمكنه مشاركة هذه الرسالة. يرجى تثبيت تطبيق مراسلة أو تواصل اجتماعي.</string>
     <string name="settings_report_bug_feature">الإبلاغ عن خلل أو طلب ميزة</string>
     <string name="settings_report_bug_feature_hint">افتح مستودع GitHub لإنشاء مشكلة.</string>
+    <string name="settings_license">الترخيص</string>
+    <string name="settings_license_hint">GNU General Public License v3.0</string>
 
     <string name="empty_string" translatable="false"></string>
 

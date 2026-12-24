@@ -40,6 +40,18 @@
 
     <string name="sound_pink_noise">핑크 노이즈</string>
     <string name="sound_white_noise">화이트 노이즈</string>
+    <string name="sound_brown_noise">브라운 노이즈</string>
+    <string name="sound_green_noise">그린 노이즈</string>
+
+    <string name="sound_forest">숲</string>
+    <string name="sound_airplane">비행기</string>
+    <string name="sound_fan">선풍기</string>
+    <string name="sound_laundry_room">세탁실</string>
+
+    <string name="sound_ambient_synth">앰비언트 신스</string>
+    <string name="sound_gentle_guitar">잔잔한 기타</string>
+    <string name="sound_lofi_beats">로파이 비트</string>
+    <string name="sound_warm_piano">따뜻한 피아노</string>
 
     <string name="settings_title">설정</string>
     <string name="settings_section_app_preferences">앱 환경설정</string>
@@ -51,6 +63,8 @@
     <string name="theme_light">라이트</string>
     <string name="theme_dark">다크</string>
     <string name="theme_auto">자동</string>
+    <string name="theme_amoled">AMOLED 다크</string>
+    <string name="settings_accent_color">강조 색상</string>
     <string name="settings_section_sound">소리</string>
     <string name="settings_equalizer">이퀄라이저</string>
     <string name="settings_equalizer_hint">헤드폰이나 스피커에 맞게 저음, 중음, 고음을 조정하세요.</string>
@@ -71,6 +85,16 @@
     <string name="language_bengali">বাংলা</string>
     <string name="language_portuguese">Português</string>
     <string name="language_tamil">தமிழ்</string>
+    <string name="language_urdu">اردو</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+    <string name="language_japanese">日本語</string>
+    <string name="language_russian">Русский</string>
+    <string name="language_german">Deutsch</string>
+    <string name="language_turkish">Türkçe</string>
+    <string name="language_vietnamese">Tiếng Việt</string>
+    <string name="language_thai">ไทย</string>
+    <string name="language_persian">فارسی</string>
+    <string name="language_punjabi">ਪੰਜਾਬੀ</string>
 
     <string name="add_custom_sound">사용자 정의 소리 추가</string>
     <string name="custom_sounds_premium_message">사용자 정의 소리는 프리미엄의 일부입니다. 일회 구매로 잠금 해제하세요.</string>
@@ -85,6 +109,10 @@
     <string name="billing_restored">구매가 복원되었습니다.</string>
     <string name="billing_restore_none">이 계정에서 활성화된 구매를 찾을 수 없습니다.</string>
     <string name="custom_sound_default_name">사용자 정의 %1$d</string>
+    <string name="custom_sound_fallback_name">사용자 정의</string>
+    <string name="custom_sound_name_dialog_title">소리 이름 지정</string>
+    <string name="custom_sound_name_hint">선택 사항입니다. 비워두면 \"사용자 정의\"로 저장됩니다.</string>
+    <string name="custom_sound_dialog_add">추가</string>
     <string name="sound_added">소리 추가됨: %1$s</string>
     <string name="could_not_add_sound">소리를 추가할 수 없습니다</string>
     <string name="sounds_reset">모든 소리가 재설정되었습니다</string>
@@ -127,11 +155,19 @@
     <string name="preset_name_label">프리셋 이름</string>
     <string name="preset_name_hint">비워두면 \"제목 없는 믹스\"로 저장됩니다</string>
     <string name="preset_dialog_save">저장</string>
+    <string name="preset_rename_title">프리셋 이름 변경</string>
+    <string name="preset_rename_confirm">이름 변경</string>
     <string name="dialog_cancel">취소</string>
     <string name="timer_dialog_title">수면 타이머</string>
     <string name="timer_dialog_subtitle">소리를 재생할 시간을 선택하세요</string>
     <string name="timer_custom">사용자 정의</string>
+    <string name="timer_custom_hint">원하는 시간을 설정하세요</string>
     <string name="timer_minutes_format">%1$d분</string>
+    <string name="timer_minutes_unit">분</string>
+    <string name="timer_custom_minutes_format">%1$s분</string>
+    <string name="timer_custom_hours_format">%1$s시간</string>
+    <string name="timer_unit_minutes">분</string>
+    <string name="timer_unit_hours">시간</string>
     <string name="timer_start">타이머 시작</string>
     <string name="timer_set">타이머가 %1$d분으로 설정되었습니다</string>
     <string name="timer_invalid_input">유효한 타이머 기간을 입력하세요</string>
@@ -177,8 +213,15 @@
     <string name="onboarding_next">다음</string>
     <string name="onboarding_start">시작</string>
     <string name="settings_section_others">기타</string>
+    <string name="share_app_title">Blankee 공유</string>
+    <string name="share_app_hint">친구와 가족에게 앱을 공유하세요.</string>
+    <string name="share_app_chooser_title">Blankee 공유 대상</string>
+    <string name="share_app_message">편안한 소리, 집중, 수면을 위한 Blankee를 사용해 보세요. 여기에서 다운로드하세요: %1$s</string>
+    <string name="no_share_app_installed">이 메시지를 공유할 수 있는 앱이 없습니다. 메시지 앱이나 소셜 앱을 설치하세요.</string>
     <string name="settings_report_bug_feature">버그 보고 또는 기능 요청</string>
     <string name="settings_report_bug_feature_hint">GitHub 저장소를 열어 문제를 생성하세요.</string>
+    <string name="settings_license">라이선스</string>
+    <string name="settings_license_hint">GNU General Public License v3.0</string>
 
     <string name="empty_string" translatable="false"></string>
 

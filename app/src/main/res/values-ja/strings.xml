@@ -40,6 +40,18 @@
 
     <string name="sound_pink_noise">ピンクノイズ</string>
     <string name="sound_white_noise">ホワイトノイズ</string>
+    <string name="sound_brown_noise">ブラウンノイズ</string>
+    <string name="sound_green_noise">グリーンノイズ</string>
+
+    <string name="sound_forest">森</string>
+    <string name="sound_airplane">飛行機</string>
+    <string name="sound_fan">扇風機</string>
+    <string name="sound_laundry_room">ランドリールーム</string>
+
+    <string name="sound_ambient_synth">アンビエントシンセ</string>
+    <string name="sound_gentle_guitar">穏やかなギター</string>
+    <string name="sound_lofi_beats">ローファイビート</string>
+    <string name="sound_warm_piano">温かいピアノ</string>
 
     <string name="settings_title">設定</string>
     <string name="settings_section_app_preferences">アプリの設定</string>
@@ -51,6 +63,8 @@
     <string name="theme_light">ライト</string>
     <string name="theme_dark">ダーク</string>
     <string name="theme_auto">自動</string>
+    <string name="theme_amoled">AMOLEDダーク</string>
+    <string name="settings_accent_color">アクセントカラー</string>
     <string name="settings_section_sound">サウンド</string>
     <string name="settings_equalizer">イコライザー</string>
     <string name="settings_equalizer_hint">ヘッドホンやスピーカーに合わせて、低音・中音・高音を調整します。</string>
@@ -95,6 +109,10 @@
     <string name="billing_restored">購入を復元しました。</string>
     <string name="billing_restore_none">このアカウントに有効な購入がありません。</string>
     <string name="custom_sound_default_name">カスタム %1$d</string>
+    <string name="custom_sound_fallback_name">カスタム</string>
+    <string name="custom_sound_name_dialog_title">サウンドに名前を付ける</string>
+    <string name="custom_sound_name_hint">任意。空の場合は「カスタム」として保存されます。</string>
+    <string name="custom_sound_dialog_add">追加</string>
     <string name="sound_added">サウンドを追加しました: %1$s</string>
     <string name="could_not_add_sound">サウンドを追加できませんでした</string>
     <string name="sounds_reset">すべてのサウンドをリセットしました</string>
@@ -137,11 +155,19 @@
     <string name="preset_name_label">プリセット名</string>
     <string name="preset_name_hint">空の場合は「無題のミックス」として保存されます</string>
     <string name="preset_dialog_save">保存</string>
+    <string name="preset_rename_title">プリセット名を変更</string>
+    <string name="preset_rename_confirm">変更</string>
     <string name="dialog_cancel">キャンセル</string>
     <string name="timer_dialog_title">スリープタイマー</string>
     <string name="timer_dialog_subtitle">サウンドを再生する時間を選択してください</string>
     <string name="timer_custom">カスタム</string>
+    <string name="timer_custom_hint">時間を自由に設定</string>
     <string name="timer_minutes_format">%1$d分</string>
+    <string name="timer_minutes_unit">分</string>
+    <string name="timer_custom_minutes_format">%1$s分</string>
+    <string name="timer_custom_hours_format">%1$s時間</string>
+    <string name="timer_unit_minutes">分</string>
+    <string name="timer_unit_hours">時間</string>
     <string name="timer_start">タイマーを開始</string>
     <string name="timer_set">%1$d 分のタイマーを設定しました</string>
     <string name="timer_invalid_input">有効なタイマー時間を入力してください</string>
@@ -187,8 +213,15 @@
     <string name="onboarding_next">次へ</string>
     <string name="onboarding_start">開始</string>
     <string name="settings_section_others">その他</string>
+    <string name="share_app_title">Blankeeを共有</string>
+    <string name="share_app_hint">友だちや家族にアプリを共有しましょう。</string>
+    <string name="share_app_chooser_title">Blankeeの共有先</string>
+    <string name="share_app_message">リラックス、集中、睡眠のためのサウンドアプリBlankeeを試してみてください。ダウンロードはこちら: %1$s</string>
+    <string name="no_share_app_installed">このメッセージを共有できるアプリがありません。メッセージアプリまたはSNSアプリをインストールしてください。</string>
     <string name="settings_report_bug_feature">バグ報告または機能リクエスト</string>
     <string name="settings_report_bug_feature_hint">GitHub リポジトリを開いて Issue を作成します。</string>
+    <string name="settings_license">ライセンス</string>
+    <string name="settings_license_hint">GNU General Public License v3.0</string>
 
     <string name="empty_string" translatable="false"></string>
 

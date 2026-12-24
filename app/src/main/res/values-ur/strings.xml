@@ -40,6 +40,18 @@
 
     <string name="sound_pink_noise">پنک نوائز</string>
     <string name="sound_white_noise">وائٹ نوائز</string>
+    <string name="sound_brown_noise">براؤن نوائز</string>
+    <string name="sound_green_noise">گرین نوائز</string>
+
+    <string name="sound_forest">جنگل</string>
+    <string name="sound_airplane">ہوائی جہاز</string>
+    <string name="sound_fan">پنکھا</string>
+    <string name="sound_laundry_room">لانڈری روم</string>
+
+    <string name="sound_ambient_synth">ایمبیئنٹ سنتھ</string>
+    <string name="sound_gentle_guitar">مدھم گٹار</string>
+    <string name="sound_lofi_beats">لو-فائی بیٹس</string>
+    <string name="sound_warm_piano">پرسکون پیانو</string>
 
     <string name="settings_title">ترتیبات</string>
     <string name="settings_section_app_preferences">ایپ کی ترجیحات</string>
@@ -51,6 +63,8 @@
     <string name="theme_light">لائٹ</string>
     <string name="theme_dark">ڈارک</string>
     <string name="theme_auto">خودکار</string>
+    <string name="theme_amoled">AMOLED ڈارک</string>
+    <string name="settings_accent_color">ایکسنٹ رنگ</string>
     <string name="settings_section_sound">آواز</string>
     <string name="settings_equalizer">ایکولائزر</string>
     <string name="settings_equalizer_hint">اپنے ہیڈ فون یا اسپیکر کے لیے باس، مڈ اور ٹریبل کو ایڈجسٹ کریں۔</string>
@@ -95,6 +109,10 @@
     <string name="billing_restored">خریداری بحال ہو گئی۔</string>
     <string name="billing_restore_none">اس اکاؤنٹ پر کوئی فعال خریداری نہیں ملی۔</string>
     <string name="custom_sound_default_name">کسٹم %1$d</string>
+    <string name="custom_sound_fallback_name">کسٹم</string>
+    <string name="custom_sound_name_dialog_title">اپنی آواز کو نام دیں</string>
+    <string name="custom_sound_name_hint">اختیاری۔ \"کسٹم\" کے نام سے محفوظ کرنے کے لیے خالی چھوڑیں۔</string>
+    <string name="custom_sound_dialog_add">شامل کریں</string>
     <string name="sound_added">آواز شامل کی گئی: %1$s</string>
     <string name="could_not_add_sound">آواز شامل نہیں ہو سکی</string>
     <string name="sounds_reset">تمام آوازیں ری سیٹ ہو گئیں</string>
@@ -137,11 +155,19 @@
     <string name="preset_name_label">پری سیٹ کا نام</string>
     <string name="preset_name_hint">خالی چھوڑنے پر یہ "بلا عنوان مکس" کے نام سے محفوظ ہوگا</string>
     <string name="preset_dialog_save">محفوظ کریں</string>
+    <string name="preset_rename_title">پری سیٹ کا نام تبدیل کریں</string>
+    <string name="preset_rename_confirm">نام تبدیل کریں</string>
     <string name="dialog_cancel">منسوخ کریں</string>
     <string name="timer_dialog_title">سلیپ ٹائمر</string>
     <string name="timer_dialog_subtitle">منتخب کریں کہ آوازیں کتنی دیر چلیں</string>
     <string name="timer_custom">کسٹم</string>
+    <string name="timer_custom_hint">اپنا وقت مقرر کریں</string>
     <string name="timer_minutes_format">%1$d منٹ</string>
+    <string name="timer_minutes_unit">منٹ</string>
+    <string name="timer_custom_minutes_format">%1$s منٹ</string>
+    <string name="timer_custom_hours_format">%1$s گھنٹے</string>
+    <string name="timer_unit_minutes">منٹ</string>
+    <string name="timer_unit_hours">گھنٹے</string>
     <string name="timer_start">ٹائمر شروع کریں</string>
     <string name="timer_set">ٹائمر %1$d منٹ کے لیے سیٹ ہو گیا</string>
     <string name="timer_invalid_input">درست دورانیہ درج کریں</string>
@@ -187,8 +213,15 @@
     <string name="onboarding_next">اگلا</string>
     <string name="onboarding_start">شروع کریں</string>
     <string name="settings_section_others">دیگر</string>
+    <string name="share_app_title">Blankee شیئر کریں</string>
+    <string name="share_app_hint">ہماری ایپ دوستوں اور خاندان کے ساتھ شیئر کریں۔</string>
+    <string name="share_app_chooser_title">Blankee اس کے ذریعے شیئر کریں</string>
+    <string name="share_app_message">پرسکون آوازوں، توجہ اور نیند کے لیے Blankee آزمائیں۔ یہاں سے ڈاؤن لوڈ کریں: %1$s</string>
+    <string name="no_share_app_installed">کوئی ایپ یہ پیغام شیئر نہیں کر سکتی۔ براہ کرم کوئی میسجنگ یا سوشل ایپ انسٹال کریں۔</string>
     <string name="settings_report_bug_feature">بگ رپورٹ کریں یا فیچر کی درخواست کریں</string>
     <string name="settings_report_bug_feature_hint">ایشو بنانے کے لیے GitHub ریپوزٹری کھولیں۔</string>
+    <string name="settings_license">لائسنس</string>
+    <string name="settings_license_hint">GNU General Public License v3.0</string>
 
     <string name="empty_string" translatable="false"></string>
 

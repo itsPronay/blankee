@@ -40,6 +40,18 @@
 
     <string name="sound_pink_noise">পিঙ্ক নয়েজ</string>
     <string name="sound_white_noise">হোয়াইট নয়েজ</string>
+    <string name="sound_brown_noise">ব্রাউন নয়েজ</string>
+    <string name="sound_green_noise">গ্রিন নয়েজ</string>
+
+    <string name="sound_forest">বন</string>
+    <string name="sound_airplane">বিমান</string>
+    <string name="sound_fan">ফ্যান</string>
+    <string name="sound_laundry_room">লন্ড্রি রুম</string>
+
+    <string name="sound_ambient_synth">অ্যাম্বিয়েন্ট সিন্থ</string>
+    <string name="sound_gentle_guitar">মৃদু গিটার</string>
+    <string name="sound_lofi_beats">লো-ফাই বিট</string>
+    <string name="sound_warm_piano">উষ্ণ পিয়ানো</string>
 
     <string name="settings_title">সেটিংস</string>
     <string name="settings_section_app_preferences">অ্যাপ পছন্দ</string>
@@ -51,6 +63,8 @@
     <string name="theme_light">হালকা</string>
     <string name="theme_dark">গাঢ়</string>
     <string name="theme_auto">স্বয়ংক্রিয়</string>
+    <string name="theme_amoled">AMOLED গাঢ়</string>
+    <string name="settings_accent_color">অ্যাকসেন্ট রং</string>
     <string name="settings_section_sound">শব্দ</string>
     <string name="settings_equalizer">ইকুয়ালাইজার</string>
     <string name="settings_equalizer_hint">আপনার হেডফোন বা স্পিকারের জন্য বেস, মিড এবং ট্রেবল সামঞ্জস্য করুন।</string>
@@ -62,9 +76,25 @@
     <string name="equalizer_preset_untitled">শিরোনামহীন প্রিসেট</string>
     <string name="equalizer_preset_name_hint">খালি রাখলে এটি \"শিরোনামহীন প্রিসেট\" নামে সংরক্ষিত হবে। একই নামের প্রিসেট প্রতিস্থাপিত হবে।</string>
     <string name="language_english">English</string>
+    <string name="language_chinese">中文 (简体)</string>
     <string name="language_bengali">বাংলা</string>
+    <string name="language_portuguese">Português</string>
+    <string name="language_tamil">தமிழ்</string>
+    <string name="language_urdu">اردو</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+    <string name="language_japanese">日本語</string>
+    <string name="language_russian">Русский</string>
+    <string name="language_german">Deutsch</string>
+    <string name="language_turkish">Türkçe</string>
+    <string name="language_vietnamese">Tiếng Việt</string>
+    <string name="language_thai">ไทย</string>
+    <string name="language_persian">فارسی</string>
+    <string name="language_punjabi">ਪੰਜਾਬੀ</string>
     <string name="language_hindi">हिंदी</string>
     <string name="language_spanish">Español</string>
+    <string name="language_korean">한국어</string>
+    <string name="language_arabic">العربية</string>
+    <string name="language_french">Français</string>
 
     <string name="add_custom_sound">কাস্টম শব্দ যোগ করুন</string>
     <string name="custom_sounds_premium_message">কাস্টম শব্দ প্রিমিয়ামের অংশ। একবার কিনে সেগুলি আনলক করুন।</string>
@@ -78,7 +108,11 @@
     <string name="billing_launch_failed">ক্রয় পর্দা খুলতে পারেনি।</string>
     <string name="billing_restored">ক্রয় পুনরুদ্ধার করা হয়েছে।</string>
     <string name="billing_restore_none">এই অ্যাকাউন্টের জন্য কোনো সক্রিয় ক্রয় পাওয়া যায়নি।</string>
-    <string name="custom_sound_default_name">Custom %1$d</string>
+    <string name="custom_sound_default_name">কাস্টম %1$d</string>
+    <string name="custom_sound_fallback_name">কাস্টম</string>
+    <string name="custom_sound_name_dialog_title">আপনার শব্দের নাম দিন</string>
+    <string name="custom_sound_name_hint">ঐচ্ছিক। খালি রাখলে \"কাস্টম\" হিসাবে সংরক্ষিত হবে।</string>
+    <string name="custom_sound_dialog_add">যোগ করুন</string>
     <string name="sound_added">শব্দ যোগ হয়েছে: %1$s</string>
     <string name="could_not_add_sound">শব্দ যোগ করা যায়নি</string>
     <string name="sounds_reset">সব শব্দ রিসেট হয়েছে</string>
@@ -121,11 +155,19 @@
     <string name="preset_name_label">প্রিসেটের নাম</string>
     <string name="preset_name_hint">খালি রেখে গেলে \"শিরোনামহীন মিক্স\" হিসাবে সংরক্ষিত হবে</string>
     <string name="preset_dialog_save">সংরক্ষণ</string>
+    <string name="preset_rename_title">প্রিসেট পুনঃনাম করুন</string>
+    <string name="preset_rename_confirm">পুনঃনাম করুন</string>
     <string name="dialog_cancel">বাতিল</string>
     <string name="timer_dialog_title">ঘুমের টাইমার</string>
     <string name="timer_dialog_subtitle">শব্দগুলো কতক্ষণ চলবে তা বেছে নিন</string>
     <string name="timer_custom">কাস্টম</string>
+    <string name="timer_custom_hint">নিজের সময় নির্ধারণ করুন</string>
     <string name="timer_minutes_format">%1$d মিনিট</string>
+    <string name="timer_minutes_unit">মিনিট</string>
+    <string name="timer_custom_minutes_format">%1$s মিনিট</string>
+    <string name="timer_custom_hours_format">%1$s ঘণ্টা</string>
+    <string name="timer_unit_minutes">মিনিট</string>
+    <string name="timer_unit_hours">ঘণ্টা</string>
     <string name="timer_start">টাইমার শুরু করুন</string>
     <string name="timer_set">টাইমার সেট করা হয়েছে %1$d মিনিটের জন্য</string>
     <string name="timer_invalid_input">টাইমারের জন্য একটি বৈধ সময়কাল প্রবেশ করুন</string>
@@ -171,8 +213,15 @@
     <string name="onboarding_next">পরবর্তী</string>
     <string name="onboarding_start">শুরু করুন</string>
     <string name="settings_section_others">অন্যান্য</string>
+    <string name="share_app_title">Blankee শেয়ার করুন</string>
+    <string name="share_app_hint">বন্ধু ও পরিবারের সাথে আমাদের অ্যাপটি শেয়ার করুন।</string>
+    <string name="share_app_chooser_title">Blankee শেয়ার করুন</string>
+    <string name="share_app_message">আরামদায়ক শব্দ, মনোযোগ ও ঘুমের জন্য Blankee ব্যবহার করে দেখুন। এখান থেকে ডাউনলোড করুন: %1$s</string>
+    <string name="no_share_app_installed">এই বার্তা শেয়ার করার মতো কোনো অ্যাপ নেই। দয়া করে একটি মেসেজিং বা সোশ্যাল অ্যাপ ইনস্টল করুন।</string>
     <string name="settings_report_bug_feature">একটি বাগ রিপোর্ট করুন বা বৈশিষ্ট্য অনুরোধ করুন</string>
     <string name="settings_report_bug_feature_hint">একটি সমস্যা তৈরি করতে GitHub রিপোজিটরি খুলুন।</string>
+    <string name="settings_license">লাইসেন্স</string>
+    <string name="settings_license_hint">GNU General Public License v3.0</string>
 
     <string name="empty_string" translatable="false"></string>
 

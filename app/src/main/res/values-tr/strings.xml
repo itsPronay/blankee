@@ -40,6 +40,18 @@
 
     <string name="sound_pink_noise">Pembe gürültü</string>
     <string name="sound_white_noise">Beyaz gürültü</string>
+    <string name="sound_brown_noise">Kahverengi gürültü</string>
+    <string name="sound_green_noise">Yeşil gürültü</string>
+
+    <string name="sound_forest">Orman</string>
+    <string name="sound_airplane">Uçak</string>
+    <string name="sound_fan">Vantilatör</string>
+    <string name="sound_laundry_room">Çamaşır odası</string>
+
+    <string name="sound_ambient_synth">Ambiyans synth</string>
+    <string name="sound_gentle_guitar">Yumuşak gitar</string>
+    <string name="sound_lofi_beats">Lo-fi ritimler</string>
+    <string name="sound_warm_piano">Sıcak piyano</string>
 
     <string name="settings_title">Ayarlar</string>
     <string name="settings_section_app_preferences">Uygulama Tercihleri</string>
@@ -51,6 +63,8 @@
     <string name="theme_light">Açık</string>
     <string name="theme_dark">Koyu</string>
     <string name="theme_auto">Auto</string>
+    <string name="theme_amoled">AMOLED Koyu</string>
+    <string name="settings_accent_color">Vurgu rengi</string>
     <string name="settings_section_sound">Ses</string>
     <string name="settings_equalizer">Ekolayzır</string>
     <string name="settings_equalizer_hint">Kulaklığınız veya hoparlörünüz için bas, orta ve tiz seviyelerini ayarlayın.</string>
@@ -95,6 +109,10 @@
     <string name="billing_restored">Satın alımlar geri yüklendi.</string>
     <string name="billing_restore_none">Bu hesap için aktif satın alım bulunamadı.</string>
     <string name="custom_sound_default_name">Özel %1$d</string>
+    <string name="custom_sound_fallback_name">Özel</string>
+    <string name="custom_sound_name_dialog_title">Sesinize ad verin</string>
+    <string name="custom_sound_name_hint">İsteğe bağlı. \"Özel\" olarak kaydetmek için boş bırakın.</string>
+    <string name="custom_sound_dialog_add">Ekle</string>
     <string name="sound_added">Ses eklendi: %1$s</string>
     <string name="could_not_add_sound">Ses eklenemedi</string>
     <string name="sounds_reset">Tüm sesler sıfırlandı</string>
@@ -137,11 +155,19 @@
     <string name="preset_name_label">Ön ayar adı</string>
     <string name="preset_name_hint">Boş bırakılırsa "Başlıksız karışım" olarak kaydedilir</string>
     <string name="preset_dialog_save">Kaydet</string>
+    <string name="preset_rename_title">Ön ayarı yeniden adlandır</string>
+    <string name="preset_rename_confirm">Değiştir</string>
     <string name="dialog_cancel">İptal</string>
     <string name="timer_dialog_title">Uyku zamanlayıcısı</string>
     <string name="timer_dialog_subtitle">Seslerin ne kadar süre çalacağını seçin</string>
     <string name="timer_custom">Özel</string>
+    <string name="timer_custom_hint">Kendi sürenizi ayarlayın</string>
     <string name="timer_minutes_format">%1$d dk</string>
+    <string name="timer_minutes_unit">dk</string>
+    <string name="timer_custom_minutes_format">%1$s dk</string>
+    <string name="timer_custom_hours_format">%1$s sa</string>
+    <string name="timer_unit_minutes">Dakika</string>
+    <string name="timer_unit_hours">Saat</string>
     <string name="timer_start">Zamanlayıcıyı başlat</string>
     <string name="timer_set">Zamanlayıcı %1$d dakika için ayarlandı</string>
     <string name="timer_invalid_input">Geçerli bir süre girin</string>
@@ -187,8 +213,15 @@
     <string name="onboarding_next">İleri</string>
     <string name="onboarding_start">Başla</string>
     <string name="settings_section_others">Diğer</string>
+    <string name="share_app_title">Blankee\'yi paylaş</string>
+    <string name="share_app_hint">Uygulamamızı arkadaşlarınız ve ailenizle paylaşın.</string>
+    <string name="share_app_chooser_title">Blankee\'yi şununla paylaş</string>
+    <string name="share_app_message">Rahatlatıcı sesler, odaklanma ve uyku için Blankee\'yi deneyin. Buradan indirin: %1$s</string>
+    <string name="no_share_app_installed">Bu mesajı paylaşabilecek bir uygulama yok. Lütfen bir mesajlaşma veya sosyal medya uygulaması yükleyin.</string>
     <string name="settings_report_bug_feature">Hata bildir veya özellik iste</string>
     <string name="settings_report_bug_feature_hint">Bir issue oluşturmak için GitHub deposunu açın.</string>
+    <string name="settings_license">Lisans</string>
+    <string name="settings_license_hint">GNU General Public License v3.0</string>
 
     <string name="empty_string" translatable="false"></string>
 

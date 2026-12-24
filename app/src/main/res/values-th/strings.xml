@@ -40,6 +40,18 @@
 
     <string name="sound_pink_noise">เสียงรบกวนสีชมพู</string>
     <string name="sound_white_noise">เสียงรบกวนสีขาว</string>
+    <string name="sound_brown_noise">เสียงรบกวนสีน้ำตาล</string>
+    <string name="sound_green_noise">เสียงรบกวนสีเขียว</string>
+
+    <string name="sound_forest">ป่า</string>
+    <string name="sound_airplane">เครื่องบิน</string>
+    <string name="sound_fan">พัดลม</string>
+    <string name="sound_laundry_room">ห้องซักผ้า</string>
+
+    <string name="sound_ambient_synth">ซินธ์แอมเบียนต์</string>
+    <string name="sound_gentle_guitar">กีตาร์นุ่มนวล</string>
+    <string name="sound_lofi_beats">บีตโลไฟ</string>
+    <string name="sound_warm_piano">เปียโนอบอุ่น</string>
 
     <string name="settings_title">การตั้งค่า</string>
     <string name="settings_section_app_preferences">การตั้งค่าของแอป</string>
@@ -51,6 +63,8 @@
     <string name="theme_light">สว่าง</string>
     <string name="theme_dark">มืด</string>
     <string name="theme_auto">อัตโนมัติ</string>
+    <string name="theme_amoled">มืดแบบ AMOLED</string>
+    <string name="settings_accent_color">สีเน้น</string>
     <string name="settings_section_sound">เสียง</string>
     <string name="settings_equalizer">อีควอไลเซอร์</string>
     <string name="settings_equalizer_hint">ปรับเสียงเบส เสียงกลาง และเสียงแหลมให้เหมาะกับหูฟังหรือลำโพงของคุณ</string>
@@ -95,6 +109,10 @@
     <string name="billing_restored">กู้คืนการซื้อแล้ว</string>
     <string name="billing_restore_none">ไม่พบการซื้อที่ใช้งานอยู่สำหรับบัญชีนี้</string>
     <string name="custom_sound_default_name">กำหนดเอง %1$d</string>
+    <string name="custom_sound_fallback_name">กำหนดเอง</string>
+    <string name="custom_sound_name_dialog_title">ตั้งชื่อเสียงของคุณ</string>
+    <string name="custom_sound_name_hint">ไม่บังคับ เว้นว่างไว้เพื่อบันทึกเป็น \"กำหนดเอง\"</string>
+    <string name="custom_sound_dialog_add">เพิ่ม</string>
     <string name="sound_added">เพิ่มเสียงแล้ว: %1$s</string>
     <string name="could_not_add_sound">ไม่สามารถเพิ่มเสียงได้</string>
     <string name="sounds_reset">รีเซ็ตเสียงทั้งหมดแล้ว</string>
@@ -137,11 +155,19 @@
     <string name="preset_name_label">ชื่อพรีเซ็ต</string>
     <string name="preset_name_hint">หากปล่อยว่าง จะบันทึกเป็น "มิกซ์ไม่มีชื่อ"</string>
     <string name="preset_dialog_save">บันทึก</string>
+    <string name="preset_rename_title">เปลี่ยนชื่อพรีเซ็ต</string>
+    <string name="preset_rename_confirm">เปลี่ยนชื่อ</string>
     <string name="dialog_cancel">ยกเลิก</string>
     <string name="timer_dialog_title">ตั้งเวลาหลับ</string>
     <string name="timer_dialog_subtitle">เลือกระยะเวลาที่ต้องการให้เสียงเล่น</string>
     <string name="timer_custom">กำหนดเอง</string>
+    <string name="timer_custom_hint">ตั้งเวลาของคุณเอง</string>
     <string name="timer_minutes_format">%1$d นาที</string>
+    <string name="timer_minutes_unit">นาที</string>
+    <string name="timer_custom_minutes_format">%1$s นาที</string>
+    <string name="timer_custom_hours_format">%1$s ชม.</string>
+    <string name="timer_unit_minutes">นาที</string>
+    <string name="timer_unit_hours">ชั่วโมง</string>
     <string name="timer_start">เริ่มจับเวลา</string>
     <string name="timer_set">ตั้งเวลาไว้ %1$d นาที</string>
     <string name="timer_invalid_input">ใส่ระยะเวลาให้ถูกต้อง</string>
@@ -187,8 +213,15 @@
     <string name="onboarding_next">ถัดไป</string>
     <string name="onboarding_start">เริ่ม</string>
     <string name="settings_section_others">อื่นๆ</string>
+    <string name="share_app_title">แชร์ Blankee</string>
+    <string name="share_app_hint">แชร์แอปของเราให้เพื่อนและครอบครัว</string>
+    <string name="share_app_chooser_title">แชร์ Blankee ผ่าน</string>
+    <string name="share_app_message">ลองใช้ Blankee เพื่อฟังเสียงผ่อนคลาย เพิ่มสมาธิ และช่วยให้นอนหลับ ดาวน์โหลดที่นี่: %1$s</string>
+    <string name="no_share_app_installed">ไม่มีแอปที่แชร์ข้อความนี้ได้ โปรดติดตั้งแอปส่งข้อความหรือแอปโซเชียล</string>
     <string name="settings_report_bug_feature">รายงานบั๊กหรือขอฟีเจอร์</string>
     <string name="settings_report_bug_feature_hint">เปิดที่เก็บ GitHub เพื่อสร้าง issue</string>
+    <string name="settings_license">สัญญาอนุญาต</string>
+    <string name="settings_license_hint">GNU General Public License v3.0</string>
 
     <string name="empty_string" translatable="false"></string>
 

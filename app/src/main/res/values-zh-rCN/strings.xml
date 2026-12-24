@@ -40,6 +40,18 @@
 
     <string name="sound_pink_noise">粉红噪音</string>
     <string name="sound_white_noise">白噪音</string>
+    <string name="sound_brown_noise">棕噪音</string>
+    <string name="sound_green_noise">绿噪音</string>
+
+    <string name="sound_forest">森林</string>
+    <string name="sound_airplane">飞机</string>
+    <string name="sound_fan">风扇</string>
+    <string name="sound_laundry_room">洗衣房</string>
+
+    <string name="sound_ambient_synth">氛围合成器</string>
+    <string name="sound_gentle_guitar">轻柔吉他</string>
+    <string name="sound_lofi_beats">低保真节拍</string>
+    <string name="sound_warm_piano">温暖钢琴</string>
 
     <string name="settings_title">设置</string>
     <string name="settings_section_app_preferences">应用偏好设置</string>
@@ -51,6 +63,8 @@
     <string name="theme_light">浅色</string>
     <string name="theme_dark">深色</string>
     <string name="theme_auto">自动</string>
+    <string name="theme_amoled">AMOLED 深色</string>
+    <string name="settings_accent_color">强调色</string>
     <string name="settings_section_sound">声音</string>
     <string name="settings_equalizer">均衡器</string>
     <string name="settings_equalizer_hint">为耳机或扬声器调节低音、中音和高音。</string>
@@ -71,6 +85,16 @@
     <string name="language_bengali">বাংলা</string>
     <string name="language_portuguese">Português</string>
     <string name="language_tamil">தமிழ்</string>
+    <string name="language_urdu">اردو</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+    <string name="language_japanese">日本語</string>
+    <string name="language_russian">Русский</string>
+    <string name="language_german">Deutsch</string>
+    <string name="language_turkish">Türkçe</string>
+    <string name="language_vietnamese">Tiếng Việt</string>
+    <string name="language_thai">ไทย</string>
+    <string name="language_persian">فارسی</string>
+    <string name="language_punjabi">ਪੰਜਾਬੀ</string>
 
     <string name="add_custom_sound">添加自定义声音</string>
     <string name="custom_sounds_premium_message">自定义声音是高级功能。通过一次性购买来解锁。</string>
@@ -85,6 +109,10 @@
     <string name="billing_restored">购买已恢复。</string>
     <string name="billing_restore_none">未找到此帐户的活跃购买。</string>
     <string name="custom_sound_default_name">自定义 %1$d</string>
+    <string name="custom_sound_fallback_name">自定义</string>
+    <string name="custom_sound_name_dialog_title">为声音命名</string>
+    <string name="custom_sound_name_hint">可选。留空将保存为 \"自定义\"。</string>
+    <string name="custom_sound_dialog_add">添加</string>
     <string name="sound_added">声音已添加：%1$s</string>
     <string name="could_not_add_sound">无法添加声音</string>
     <string name="sounds_reset">所有声音已重置</string>
@@ -127,11 +155,19 @@
     <string name="preset_name_label">预设名称</string>
     <string name="preset_name_hint">如果留空，将被保存为 \"未标题的混合\"</string>
     <string name="preset_dialog_save">保存</string>
+    <string name="preset_rename_title">重命名预设</string>
+    <string name="preset_rename_confirm">重命名</string>
     <string name="dialog_cancel">取消</string>
     <string name="timer_dialog_title">睡眠定时器</string>
     <string name="timer_dialog_subtitle">选择声音播放的时长</string>
     <string name="timer_custom">自定义</string>
+    <string name="timer_custom_hint">设置您自己的时间</string>
     <string name="timer_minutes_format">%1$d 分钟</string>
+    <string name="timer_minutes_unit">分钟</string>
+    <string name="timer_custom_minutes_format">%1$s 分钟</string>
+    <string name="timer_custom_hours_format">%1$s 小时</string>
+    <string name="timer_unit_minutes">分钟</string>
+    <string name="timer_unit_hours">小时</string>
     <string name="timer_start">开始定时</string>
     <string name="timer_set">计时器设置为 %1$d 分钟</string>
     <string name="timer_invalid_input">输入有效的计时器时间</string>
@@ -177,8 +213,15 @@
     <string name="onboarding_next">下一步</string>
     <string name="onboarding_start">开始</string>
     <string name="settings_section_others">其他</string>
+    <string name="share_app_title">分享 Blankee</string>
+    <string name="share_app_hint">与朋友和家人分享我们的应用。</string>
+    <string name="share_app_chooser_title">分享 Blankee 到</string>
+    <string name="share_app_message">试试 Blankee，用舒缓的声音帮助放松、专注和睡眠。在此下载：%1$s</string>
+    <string name="no_share_app_installed">没有应用可以分享此消息。请安装通讯或社交应用。</string>
     <string name="settings_report_bug_feature">报告错误或请求功能</string>
     <string name="settings_report_bug_feature_hint">打开 GitHub 存储库以创建问题。</string>
+    <string name="settings_license">许可证</string>
+    <string name="settings_license_hint">GNU General Public License v3.0</string>
 
     <string name="empty_string" translatable="false"></string>
 
